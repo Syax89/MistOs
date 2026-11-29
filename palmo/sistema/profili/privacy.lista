@@ -1,0 +1,23 @@
+# Profilo "privacy": SEMPRE attivo con Palmo.
+# job:<nome>     -> /etc/upstart/<nome>.conf disattivato (rinominato .palmo-off)
+# cron:<testo>   -> riga di /etc/crontab/root commentata se contiene <testo>
+# host:<dominio> -> dominio bloccato in /etc/hosts (0.0.0.0)
+# Telemetria
+job:phd
+job:fastmetrics
+job:clickstream_logging
+# job:dynconfig  -> NON spegnere: wi.conf e x_prelaunch.conf aspettano "started dynconfig" per avviare X (Kindle bloccato sul logo)
+job:stackdumpd
+# configurazione remota Amazon (rcm): nessun job upstart ne dipende (verificato); con l'interfaccia
+# Amazon (STOCK) Java potrebbe interrogarlo via lipc: senza, niente configurazione remota (da provare in STOCK)
+job:rcm
+cron:dem_heartbeat
+host:det-g7g.amazon.com
+host:det-ta-g7g.amazon.com
+host:device-metrics-us.amazon.com
+host:device-metrics-us-ud.amazon.com
+host:dcape-na.amazon.com
+host:pins.amazon.com
+# Aggiornamenti automatici Amazon (possono togliere il jailbreak)
+job:otaupd
+job:otav3

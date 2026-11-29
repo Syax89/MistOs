@@ -1,0 +1,8 @@
+build/
+terze-parti/
+# dati del dispositivo (numero di serie, backup delle partizioni): mai pubblicare
+dati-kindle/
+.DS_Store
+._*
+# chiavi SSH personali (ognuno mette la sua)
+extensions/palmo-ssh/authorized_keys

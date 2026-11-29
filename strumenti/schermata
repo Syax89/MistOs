@@ -1,0 +1,12 @@
+#!/bin/sh
+# Salva lo schermo del Kindle in PNG: strumenti/schermata [file.png]
+D=$(cd "$(dirname "$0")" && pwd)
+OUT=${1:-"$D/../build/schermata.png"}
+"$D/ks" 'dd if=/dev/fb0 bs=1088 count=1452 2>/dev/null' | python3 -c "
+import sys,struct,zlib
+w,h,s=1072,1448,1088
+d=sys.stdin.buffer.read()
+rows=b''.join(b'\x00'+d[y*s:y*s+w] for y in range(h))
+def ch(t,b): return struct.pack('>I',len(b))+t+b+struct.pack('>I',zlib.crc32(t+b)&0xffffffff)
+open(sys.argv[1],'wb').write(b'\x89PNG\r\n\x1a\n'+ch(b'IHDR',struct.pack('>IIBBBBB',w,h,8,0,0,0,0))+ch(b'IDAT',zlib.compress(rows,6))+ch(b'IEND',b''))
+" "$OUT" && echo "$OUT"

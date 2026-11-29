@@ -1,0 +1,37 @@
+#!/bin/sh
+# Simula tocchi sul Kindle (iniettando eventi nel touchscreen). Per test ripetibili.
+#   tocca X Y            tocco breve
+#   tocca X Y lungo      pressione lunga (1,5 s)
+#   tocca X Y X2 Y2      trascinamento (swipe) da X,Y a X2,Y2
+D=$(cd "$(dirname "$0")" && pwd)
+python3 - "$@" <<'PY' | "$D/ks" 'cat > /tmp/tocca.bin'
+import struct, sys
+def ev(t, c, v): return struct.pack('<iiHHi', 0, 0, t, c, v)
+EV_SYN, EV_KEY, EV_ABS = 0, 1, 3
+SYN = ev(EV_SYN, 0, 0)
+# il kernel scarta una coordinata uguale all'ultima registrata (un Palmo appena avviato non la
+# vedrebbe): prima un valore diverso di 1, poi quello vero, così quello vero passa sempre
+def down(x, y): return (ev(EV_ABS,0x2f,0)+ev(EV_ABS,0x39,7)+ev(EV_ABS,0x35,x^1)+ev(EV_ABS,0x35,x)
+                        +ev(EV_ABS,0x36,y^1)+ev(EV_ABS,0x36,y)+ev(EV_KEY,0x14a,1)+SYN)
+def move(x, y): return ev(EV_ABS,0x35,x)+ev(EV_ABS,0x36,y)+SYN
+def up(): return ev(EV_ABS,0x39,-1)+ev(EV_KEY,0x14a,0)+SYN
+a = sys.argv[1:]
+x, y = int(a[0]), int(a[1])
+chunks, sleeps = [down(x, y)], []
+if len(a) == 4:
+    x2, y2 = int(a[2]), int(a[3])
+    for i in range(1, 9):
+        chunks.append(move(x + (x2-x)*i//8, y + (y2-y)*i//8)); sleeps.append(30000)
+    sleeps.append(30000)
+else:
+    sleeps.append(1500000 if len(a) == 3 else 120000)
+chunks.append(up())
+# formato: [n blocchi][lunghezze][attese] + dati, poi uno script sh li scrive con pause
+script = "#!/bin/sh\nF=/tmp/tocca.bin\nO=0\n"
+for i, c in enumerate(chunks):
+    script += f"dd if=$F of=/dev/input/event1 bs=16 skip=$O count={len(c)//16} 2>/dev/null\nO=$((O+{len(c)//16}))\n"
+    if i < len(sleeps): script += f"usleep {sleeps[i]}\n"
+sys.stdout.buffer.write(b''.join(chunks))
+open('/tmp/tocca-script.sh','w').write(script)
+PY
+cat /tmp/tocca-script.sh | "$D/ks" 'cat > /tmp/tocca.sh; sh /tmp/tocca.sh'

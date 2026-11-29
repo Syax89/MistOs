@@ -1,0 +1,11 @@
+{
+  "items": [
+    {
+      "name": "Palmo SSH",
+      "priority": 0,
+      "items": [
+        { "name": "Stato rete USB e moduli (solo lettura)", "priority": 1, "action": "/bin/sh", "params": "/mnt/us/extensions/palmo-ssh/bin/ssh.sh stato" }
+      ]
+    }
+  ]
+}

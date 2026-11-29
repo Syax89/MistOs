@@ -1,0 +1,271 @@
+# Palmo — en. Generato da strumenti/genera-lingue.py: non modificare a mano.
+Impossibile avviare %s	Unable to start %s
+%s chiusa	%s closed
+%s: fatto	%s: done
+%s: errore (vedi log)	%s: error (see log)
+Tutte	All
+Sistema	System
+App	Apps
+Lettura	Reading
+Strumenti	Tools
+Giochi	Games
+Rete	Network
+Libri	Books
+Store	Store
+Impostazioni	Settings
+Aggiornamenti	Updates
+In standby	Sleeping
+Premi il tasto di accensione per riattivare\nBatteria %d%%	Press the power button to wake up\nBattery %d%%
+Collegato al computer	Connected to computer
+Puoi copiare libri e app nella memoria del Kindle.\nEspelli il Kindle dal computer per tornare a Palmo.	You can copy books and apps to the Kindle's storage.\nEject the Kindle from the computer to return to Palmo.
+Download non riuscito (%s)	Download failed (%s)
+errore di rete	network error
+GitHub non raggiungibile. Controlla il Wi-Fi.	Can't reach GitHub. Check the Wi-Fi.
+Limite di richieste GitHub raggiunto: riprova tra un'ora o aggiungi un token nelle Impostazioni.	GitHub request limit reached: try again in an hour or add a token in Settings.
+Catalogo non disponibile	Catalog unavailable
+Nessun risultato	No results
+Scrivi il repo come utente/nome	Enter the repo as user/name
+Repository %s non trovato	Repository %s not found
+Copia non riuscita	Copy failed
+Repository non valido	Invalid repository
+Nessuna release trovata	No release found
+Archivio danneggiato o formato non supportato	Damaged archive or unsupported format
+%s %s aggiornata	%s %s updated
+%s %s installata	%s %s installed
+Non installata dallo Store	Not installed from the Store
+%s rimossa	%s removed
+Indietro	Back
+Attendere…	Please wait…
+AZIONI	ACTIONS
+Rimozione in corso	Removing
+Rimuovere «%s»? I file dell'app verranno cancellati.	Remove “%s”? The app's files will be deleted.
+Rimuovi	Remove
+Annulla	Cancel
+Aggiornamento in corso	Updating
+Apri	Open
+INFORMAZIONI	INFORMATION
+App di sistema	System app
+App Palmo	Palmo app
+Estensione KUAL	KUAL extension
+Tipo	Type
+Categoria	Category
+Versione	Version
+Cartella	Folder
+STORE	STORE
+Repository	Repository
+Versione installata	Installed version
+Aggiorna all'ultima versione	Update to the latest version
+Rimuovi app	Remove app
+Questa app non è stata installata dallo Store: per rimuoverla cancella la sua cartella via USB.	This app was not installed from the Store: to remove it, delete its folder over USB.
+Nessuna app in questa categoria.\nAprile dallo Store.	No apps in this category.\nGet some from the Store.
+Connesso a %s	Connected to %s
+Connessione a %s non riuscita	Couldn't connect to %s
+Connessione in corso	Connecting
+Rete %s dimenticata	Network %s forgotten
+Ricerca reti	Searching for networks
+Dimenticare la rete «%s»? Servirà di nuovo la password.	Forget the network “%s”? You'll need the password again.
+Dimentica	Forget
+Password di %s	Password for %s
+ · connessa	 · connected
+ · salvata	 · saved
+Nessuna rete trovata	No networks found
+Tocca Aggiorna per cercare di nuovo	Tap Refresh to search again
+RETI DISPONIBILI	AVAILABLE NETWORKS
+Aggiorna	Refresh
+Sincronizzazione Amazon attivata	Amazon sync turned on
+Sincronizzazione Amazon disattivata	Amazon sync turned off
+Operazione non riuscita (vedi log)	Operation failed (see log)
+Attivo la sincronizzazione	Turning on sync
+Disattivo la sincronizzazione	Turning off sync
+Token salvato	Token saved
+Token rimosso	Token removed
+Token GitHub (facoltativo)	GitHub token (optional)
+Catalogo salvato	Catalog saved
+URL del catalogo	Catalog URL
+Repository salvato	Repository saved
+Repository di Palmo	Palmo repository
+Riavviare con l'interfaccia Kindle originale? Per tornare a Palmo cancella il file STOCK dalla memoria del Kindle o usa KUAL.	Restart with the original Kindle interface? To return to Palmo, delete the STOCK file from the Kindle's storage or use KUAL.
+Chiudere Palmo e tornare all'interfaccia Kindle?	Close Palmo and return to the Kindle interface?
+Continua	Continue
+Avvio diretto attivo: al prossimo riavvio il Kindle si accenderà in Palmo	Direct boot on: the Kindle will start in Palmo at the next restart
+Avvio diretto disattivato	Direct boot off
+Operazione non riuscita	Operation failed
+All'accensione il Kindle aprirà Palmo invece dell'interfaccia Amazon.\n\nPer tornare indietro: Impostazioni › Torna all'interfaccia Kindle, oppure crea un file STOCK nella memoria del Kindle via USB.	When switched on, the Kindle will open Palmo instead of the Amazon interface.\n\nTo go back: Settings › Return to Kindle interface, or create a STOCK file in the Kindle's storage over USB.
+Attiva	Turn on
+Mai (solo con il tasto)	Never (button only)
+Dopo %d minuti	After %d minutes
+Mai	Never
+Standby automatico	Auto sleep
+Chiaro	Light
+Scuro	Dark
+Contrasto alto	High contrast
+Piccolo	Small
+Normale	Normal
+Grande	Large
+Tema	Theme
+Riapro Palmo…	Restarting Palmo…
+Dimensione del testo	Text size
+Lingua	Language
+SSH via cavo attivo: root@192.168.15.244 (si spegne da solo dopo 5 minuti senza connessioni)	SSH over cable on: root@192.168.15.244 (turns itself off after 5 minutes without connections)
+Modalità chiavetta USB	USB drive mode
+Attivo la rete USB	Turning on USB network
+Torno in modalità chiavetta	Back to USB drive mode
+Riavvio…	Restarting…
+Spegnimento…	Shutting down…
+Riavviare il Kindle?	Restart the Kindle?
+Riavvia	Restart
+Spegnere il Kindle?	Turn off the Kindle?
+Spegni	Turn off
+(vuoto)	(empty)
+Disattivato	Off
+Non connesso	Not connected
+LUCE FRONTALE	FRONT LIGHT
+Avvio diretto in Palmo	Start directly in Palmo
+Il Kindle si accende direttamente in Palmo	The Kindle starts straight into Palmo
+Telemetria Amazon	Amazon telemetry
+Bloccata (servizi spenti, domini bloccati)	Blocked (services off, domains blocked)
+Non bloccata	Not blocked
+Aggiornamenti Amazon	Amazon updates
+Bloccati	Blocked
+Attivi	On
+Account e sincronizzazione Amazon	Amazon account and sync
+Consegna e sincronizzazione dei libri Amazon	Delivery and sync of Amazon books
+Versione %s%s	Version %s%s
+ · disponibile un aggiornamento	 · update available
+Canale beta	Beta channel
+Ricevi anche le versioni di prova	Also receive test versions
+Catalogo dello Store	Store catalog
+Token GitHub	GitHub token
+Impostato	Set
+Non impostato (60 richieste/ora)	Not set (60 requests/hour)
+SSH via cavo USB	SSH over USB cable
+SISTEMA	SYSTEM
+Info	About
+Registro di Palmo	Palmo log
+Torna all'interfaccia Kindle	Return to Kindle interface
+Dispositivo	Device
+Firmware Amazon	Amazon firmware
+ · in carica	 · charging
+Batteria	Battery
+%d MB liberi	%d MB free
+Memoria	Storage
+Modalità	Mode
+Avvio diretto	Direct boot
+Ospite (avviato da KUAL)	Guest (started from KUAL)
+LICENZE	LICENSES
+Palmo è software libero (GPLv3). Usa LVGL (MIT), FBInk (GPLv3), stb_truetype (pubblico dominio) e lodepng (zlib). I font Amazon Ember sono quelli già presenti nel Kindle.	Palmo is free software (GPLv3). It uses LVGL (MIT), FBInk (GPLv3), stb_truetype (public domain) and lodepng (zlib). The Amazon Ember fonts are the ones already on the Kindle.
+Nessuna descrizione	No description
+In evidenza	Featured
+App per Kindle selezionate e verificate.	Selected and verified Kindle apps.
+Carico il catalogo	Loading catalog
+Risultati da GitHub (solo progetti per Kindle). Verifica sempre l'autore prima di installare.	Results from GitHub (Kindle projects only). Always check the author before installing.
+Cerco su GitHub	Searching GitHub
+Cerca app per Kindle	Search Kindle apps
+Cerco il repository	Looking up the repository
+Repository (utente/nome)	Repository (user/name)
+Installate	Installed
+Nessuna app installata dallo Store	No apps installed from the Store
+Download e installazione	Downloading and installing
+«%s» non fa parte del catalogo verificato. Le app hanno accesso completo al Kindle: installa solo se ti fidi di %s.	“%s” is not in the verified catalog. Apps have full access to the Kindle: install only if you trust %s.
+Installa	Install
+Rimozione	Removing
+Rimuovere «%s» dal Kindle?	Remove “%s” from the Kindle?
+Descrizione	Description
+Stelle	Stars
+Origine	Source
+Catalogo verificato di Palmo	Palmo verified catalog
+GitHub (non verificata)	GitHub (not verified)
+App per Kindle selezionate	Selected Kindle apps
+Cerca su GitHub	Search GitHub
+Estensioni KUAL e app per Kindle	KUAL extensions and Kindle apps
+Aggiungi un repository	Add a repository
+Scrivi utente/nome di un progetto GitHub	Enter user/name of a GitHub project
+SUL TUO KINDLE	ON YOUR KINDLE
+Aggiorna o rimuovi le app dello Store	Update or remove Store apps
+Aggiornamento di Palmo	Palmo update
+Installare Palmo %s? Palmo si riavvierà; se la nuova versione non parte torna da sola alla precedente.	Install Palmo %s? Palmo will restart; if the new version doesn't start it goes back to the previous one by itself.
+Aggiornamento app	App update
+Versione %s disponibile (installata %s)	Version %s available (installed %s)
+Scarica e installa	Download and install
+Palmo %s è aggiornato	Palmo %s is up to date
+Nessun aggiornamento	No updates
+APP DELLO STORE	STORE APPS
+%s → %s · tocca per aggiornare	%s → %s · tap to update
+Tutte le app sono aggiornate	All apps are up to date
+Controllo aggiornamenti	Checking for updates
+Scarico KOReader (circa 60 MB)	Downloading KOReader (about 60 MB)
+Per leggere i libri Palmo usa KOReader: legge EPUB, PDF, MOBI/AZW3 senza DRM, CBZ, FB2 e DjVu.	Palmo uses KOReader for books: it reads DRM-free EPUB, PDF, MOBI/AZW3, CBZ, FB2 and DjVu.
+Installa KOReader	Install KOReader
+I libri vanno copiati via USB nella cartella documents del Kindle.	Copy books over USB into the Kindle's documents folder.
+Benvenuto	Welcome
+Palmo è pronto. Tre passi per iniziare:	Palmo is ready. Three steps to get started:
+Serve per lo Store e gli aggiornamenti	Needed for the Store and updates
+1. Wi-Fi	1. Wi-Fi
+1. Collegati al Wi-Fi	1. Connect to Wi-Fi
+2. Lettore di libri	2. Book reader
+2. Installa KOReader	2. Install KOReader
+KOReader è installato	KOReader is installed
+Per leggere EPUB, PDF, MOBI e fumetti	To read EPUB, PDF, MOBI and comics
+3. Avvio diretto	3. Direct boot
+Il Kindle si accende in Palmo	The Kindle starts in Palmo
+Impostazioni › Avvio e standby	Settings › Startup and sleep
+DA SAPERE	GOOD TO KNOW
+• Per tornare a Palmo chiudi l'app dal suo menu (KOReader: Menu › Esci) o tieni premuto l'angolo in alto a sinistra.\n• Tieni premuta un'icona per informazioni o per rimuovere l'app.\n• Telemetria e aggiornamenti automatici di Amazon sono bloccati.	• To return to Palmo, close the app from its menu (KOReader: Menu › Exit) or press and hold the top-left corner.\n• Press and hold an icon for info or to remove the app.\n• Amazon telemetry and automatic updates are blocked.
+Inizia	Get started
+Repository degli aggiornamenti non impostato (Impostazioni › Aggiornamenti e Store)	Update repository not set (Settings › Updates and Store)
+Nessuna release pubblicata	No release published
+La release %s non contiene il pacchetto di Palmo	Release %s doesn't contain the Palmo package
+Pacchetto danneggiato (SHA-256 non corrisponde): aggiornamento annullato	Damaged package (SHA-256 mismatch): update cancelled
+Pacchetto non valido	Invalid package
+Palmo %s installato. Riavvio di Palmo…	Palmo %s installed. Restarting Palmo…
+protetta	secured
+aperta	open
+La versione %s è stata scartata: non partiva (3 avvii falliti)	Version %s was discarded: it didn't start (3 failed starts)
+La versione %s non è più disponibile: Palmo %s è aggiornato	Version %s is no longer available: Palmo %s is up to date
+Impossibile attivare la nuova versione (memoria piena o in sola lettura)	Couldn't activate the new version (storage full or read-only)
+Fuso orario	Time zone
+Roma	Rome
+Londra	London
+Lisbona	Lisbon
+Parigi	Paris
+Berlino	Berlin
+Madrid	Madrid
+Atene	Athens
+Mosca	Moscow
+New York	New York
+Chicago	Chicago
+Denver	Denver
+Los Angeles	Los Angeles
+San Paolo	São Paulo
+Nuova Delhi	New Delhi
+Pechino	Beijing
+Tokyo	Tokyo
+Sydney	Sydney
+UTC (ora universale)	UTC (universal time)
+standby dopo %d min	standby after %d min
+standby solo con il tasto	standby with button only
+Avvio normale	Normal startup
+Telemetria e aggiornamenti Amazon bloccati	Amazon telemetry and updates blocked
+Telemetria Amazon non bloccata	Amazon telemetry not blocked
+Aspetto	Appearance
+Scuro inverte i colori (comodo al buio); Contrasto alto rende i testi più neri. La dimensione del testo riapre Palmo.	Dark inverts the colors (handy in the dark); High contrast makes text blacker. Changing the text size restarts Palmo.
+Lingua e ora	Language and time
+Avvio e standby	Startup and sleep
+Il tasto di accensione mette sempre in standby e risveglia.	The power button always puts to sleep and wakes up.
+Privacy	Privacy
+Gli aggiornamenti automatici di Amazon restano bloccati perché potrebbero togliere il jailbreak.	Amazon's automatic updates stay blocked because they could remove the jailbreak.
+Aggiornamenti e Store	Updates and Store
+AVANZATE	ADVANCED
+Sviluppatore	Developer
+Copia la tua chiave pubblica in palmo/rete/authorized_keys (via USB). Se nessuno è collegato, dopo 5 minuti torna la modalità chiavetta USB.	Copy your public key to palmo/rete/authorized_keys (over USB). If nobody connects, USB drive mode returns after 5 minutes.
+Estensioni	Extensions
+Per tornare a Palmo chiudi l'app dal suo menu (KOReader: Menu › Esci). Le app che non bloccano il touch si chiudono anche tenendo premuto l'angolo in alto a sinistra.	To return to Palmo, close the app from its menu (KOReader: Menu › Exit). Apps that don't lock the touchscreen also close when you press and hold the top-left corner.
+Reinstalla	Reinstall
+Stato	Status
+Già sul Kindle (installata a mano)	Already on the Kindle (installed manually)
+Questo repository non contiene un'app per Kindle riconoscibile (app.json, estensione KUAL o pacchetto per /mnt/us).	This repository doesn't contain a recognisable Kindle app (app.json, KUAL extension or /mnt/us package).
+Fuso di Amazon	Amazon time zone
+SSH via cavo USB attivo	SSH over USB cable on
+SSH via cavo USB spento	SSH over USB cable off
+Catalogo incluso	Built-in catalogue
+«%s» è già sul Kindle, installata a mano. Sostituirla con l'ultima versione?	“%s” is already on the Kindle, installed manually. Replace it with the latest version?

@@ -1,0 +1,11 @@
+{
+  "items": [
+    {
+      "name": "Diagnostica",
+      "priority": 0,
+      "items": [
+        { "name": "Raccogli info di sistema", "priority": 1, "action": "/bin/sh", "params": "/mnt/us/extensions/diagnostica/bin/dump.sh" }
+      ]
+    }
+  ]
+}

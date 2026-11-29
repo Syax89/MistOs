@@ -1,0 +1,4 @@
+#!/bin/sh
+# Esegue un comando sul Kindle via SSH (cavo USB, USBNetwork attivo).
+exec ssh -i "$HOME/.ssh/kindle_palmo" -o IdentitiesOnly=yes -o UserKnownHostsFile="$HOME/.ssh/known_hosts_kindle" \
+  -o BatchMode=yes -o LogLevel=ERROR -o ConnectTimeout=8 root@192.168.15.244 "$@"

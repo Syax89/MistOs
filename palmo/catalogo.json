@@ -1,0 +1,18 @@
+{
+  "versione": 1,
+  "descrizione": "Catalogo verificato di Palmo: app per Kindle con release pubbliche su GitHub.",
+  "app": [
+    {"repo": "koreader/koreader", "nome": "KOReader", "categoria": "Lettura", "rileva": "/mnt/us/koreader/koreader.sh",
+     "descrizione": "Lettore di libri completo: EPUB, PDF, MOBI, CBZ, DjVu. È il lettore predefinito di Palmo."},
+    {"repo": "bfabiszewski/kterm", "nome": "kterm", "categoria": "Strumenti", "rileva": "/mnt/us/extensions/kterm",
+     "descrizione": "Terminale con tastiera a schermo per usare la shell del Kindle."},
+    {"repo": "ngxson/hobby-kindle-http-file-server", "nome": "File Browser", "categoria": "Strumenti",
+     "descrizione": "Server web per gestire i file del Kindle dal browser del computer o del telefono."},
+    {"repo": "huangziwei/readinglog", "nome": "ReadingLog", "categoria": "Lettura",
+     "descrizione": "Registra le sessioni di lettura e mostra le statistiche."},
+    {"repo": "lennardollesch/KindleCron", "nome": "KindleCron", "categoria": "Strumenti",
+     "descrizione": "Attività pianificate che funzionano anche con il Kindle in standby."},
+    {"repo": "KindleModding/KWebBrew", "nome": "KWebBrew", "categoria": "Strumenti",
+     "descrizione": "App web (HTML) locali sul Kindle."}
+  ]
+}

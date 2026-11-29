@@ -1,0 +1,28 @@
+#!/bin/sh
+# Trascinamento lento sul Kindle (per provare lo scroll): trascina X Y X2 Y2 [ms] [passi]
+# Default: 1200 ms, 40 passi (come un dito vero).
+D=$(cd "$(dirname "$0")" && pwd)
+python3 - "$@" <<'PY' | "$D/ks" 'cat > /tmp/trascina.bin'
+import struct, sys
+a = sys.argv[1:]
+x, y, x2, y2 = map(int, a[:4])
+ms = int(a[4]) if len(a) > 4 else 1200
+n = int(a[5]) if len(a) > 5 else 40
+def ev(t, c, v): return struct.pack('<iiHHi', 0, 0, t, c, v)
+SYN = ev(0, 0, 0)
+# valore diverso di 1 e poi quello vero: vedi strumenti/tocca
+chunks = [ev(3,0x2f,0)+ev(3,0x39,9)+ev(3,0x35,x^1)+ev(3,0x35,x)+ev(3,0x36,y^1)+ev(3,0x36,y)+ev(1,0x14a,1)+SYN]
+for i in range(1, n + 1):
+    chunks.append(ev(3,0x35,x+(x2-x)*i//n)+ev(3,0x36,y+(y2-y)*i//n)+SYN)
+chunks.append(ev(3,0x39,-1)+ev(1,0x14a,0)+SYN)
+step = ms * 1000 // n
+sh = "F=/tmp/trascina.bin\nO=0\n"
+for i, c in enumerate(chunks):
+    k = len(c) // 16
+    sh += f"dd if=$F of=/dev/input/event1 bs=16 skip=$O count={k} 2>/dev/null\nO=$((O+{k}))\n"
+    if i < len(chunks) - 1: sh += f"usleep {step}\n"
+data = b''.join(chunks)
+sys.stdout.buffer.write(data)
+open('/tmp/trascina-script.sh', 'w').write(sh)
+PY
+cat /tmp/trascina-script.sh | "$D/ks" 'cat > /tmp/trascina.sh; sh /tmp/trascina.sh'

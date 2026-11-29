@@ -1,0 +1,17 @@
+# Profilo "amazon-sync": sincronizzazione account, consegna libri, Whispersync.
+# Applicato = sync SPENTA (default di Palmo). Rimosso = sync accesa.
+job:tmd
+job:todo
+job:archive
+job:dmld
+job:whisperstore
+job:progressivedownloads
+host:todo-g7g.amazon.com
+host:todo-ta-g7g.amazon.com
+host:cde-g7g.amazon.com
+host:cde-ta-g7g.amazon.com
+host:cde-ta-g7g-sha-proxy.amazon.com
+host:firs-g7g.amazon.com
+host:firs-ta-g7g.amazon.com
+host:firs-ta-g7g-sha-proxy.amazon.com
+host:annotation-mapping-proxy-na.amazon.com

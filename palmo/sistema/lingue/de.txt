@@ -1,0 +1,271 @@
+# Palmo — de. Generato da strumenti/genera-lingue.py: non modificare a mano.
+Impossibile avviare %s	%s kann nicht gestartet werden
+%s chiusa	%s geschlossen
+%s: fatto	%s: erledigt
+%s: errore (vedi log)	%s: Fehler (siehe Protokoll)
+Tutte	Alle
+Sistema	System
+App	Apps
+Lettura	Lesen
+Strumenti	Werkzeuge
+Giochi	Spiele
+Rete	Netzwerk
+Libri	Bücher
+Store	Store
+Impostazioni	Einstellungen
+Aggiornamenti	Updates
+In standby	Im Standby
+Premi il tasto di accensione per riattivare\nBatteria %d%%	Zum Aufwecken die Ein-/Aus-Taste drücken\nAkku %d%%
+Collegato al computer	Mit Computer verbunden
+Puoi copiare libri e app nella memoria del Kindle.\nEspelli il Kindle dal computer per tornare a Palmo.	Du kannst Bücher und Apps auf den Kindle kopieren.\nWirf den Kindle am Computer aus, um zu Palmo zurückzukehren.
+Download non riuscito (%s)	Download fehlgeschlagen (%s)
+errore di rete	Netzwerkfehler
+GitHub non raggiungibile. Controlla il Wi-Fi.	GitHub nicht erreichbar. WLAN prüfen.
+Limite di richieste GitHub raggiunto: riprova tra un'ora o aggiungi un token nelle Impostazioni.	GitHub-Anfragelimit erreicht: in einer Stunde erneut versuchen oder in den Einstellungen ein Token hinzufügen.
+Catalogo non disponibile	Katalog nicht verfügbar
+Nessun risultato	Keine Ergebnisse
+Scrivi il repo come utente/nome	Repo als Benutzer/Name eingeben
+Repository %s non trovato	Repository %s nicht gefunden
+Copia non riuscita	Kopieren fehlgeschlagen
+Repository non valido	Ungültiges Repository
+Nessuna release trovata	Kein Release gefunden
+Archivio danneggiato o formato non supportato	Archiv beschädigt oder Format nicht unterstützt
+%s %s aggiornata	%s %s aktualisiert
+%s %s installata	%s %s installiert
+Non installata dallo Store	Nicht aus dem Store installiert
+%s rimossa	%s entfernt
+Indietro	Zurück
+Attendere…	Bitte warten…
+AZIONI	AKTIONEN
+Rimozione in corso	Wird entfernt
+Rimuovere «%s»? I file dell'app verranno cancellati.	„%s“ entfernen? Die Dateien der App werden gelöscht.
+Rimuovi	Entfernen
+Annulla	Abbrechen
+Aggiornamento in corso	Wird aktualisiert
+Apri	Öffnen
+INFORMAZIONI	INFORMATIONEN
+App di sistema	System-App
+App Palmo	Palmo-App
+Estensione KUAL	KUAL-Erweiterung
+Tipo	Typ
+Categoria	Kategorie
+Versione	Version
+Cartella	Ordner
+STORE	STORE
+Repository	Repository
+Versione installata	Installierte Version
+Aggiorna all'ultima versione	Auf neueste Version aktualisieren
+Rimuovi app	App entfernen
+Questa app non è stata installata dallo Store: per rimuoverla cancella la sua cartella via USB.	Diese App wurde nicht aus dem Store installiert: zum Entfernen ihren Ordner per USB löschen.
+Nessuna app in questa categoria.\nAprile dallo Store.	Keine Apps in dieser Kategorie.\nHol dir welche im Store.
+Connesso a %s	Verbunden mit %s
+Connessione a %s non riuscita	Verbindung mit %s fehlgeschlagen
+Connessione in corso	Verbindung wird hergestellt
+Rete %s dimenticata	Netzwerk %s vergessen
+Ricerca reti	Netzwerke werden gesucht
+Dimenticare la rete «%s»? Servirà di nuovo la password.	Netzwerk „%s“ vergessen? Das Passwort wird erneut benötigt.
+Dimentica	Vergessen
+Password di %s	Passwort für %s
+ · connessa	 · verbunden
+ · salvata	 · gespeichert
+Nessuna rete trovata	Keine Netzwerke gefunden
+Tocca Aggiorna per cercare di nuovo	Auf Aktualisieren tippen, um erneut zu suchen
+RETI DISPONIBILI	VERFÜGBARE NETZWERKE
+Aggiorna	Aktualisieren
+Sincronizzazione Amazon attivata	Amazon-Synchronisierung aktiviert
+Sincronizzazione Amazon disattivata	Amazon-Synchronisierung deaktiviert
+Operazione non riuscita (vedi log)	Vorgang fehlgeschlagen (siehe Protokoll)
+Attivo la sincronizzazione	Synchronisierung wird aktiviert
+Disattivo la sincronizzazione	Synchronisierung wird deaktiviert
+Token salvato	Token gespeichert
+Token rimosso	Token entfernt
+Token GitHub (facoltativo)	GitHub-Token (optional)
+Catalogo salvato	Katalog gespeichert
+URL del catalogo	Katalog-URL
+Repository salvato	Repository gespeichert
+Repository di Palmo	Palmo-Repository
+Riavviare con l'interfaccia Kindle originale? Per tornare a Palmo cancella il file STOCK dalla memoria del Kindle o usa KUAL.	Mit der originalen Kindle-Oberfläche neu starten? Um zu Palmo zurückzukehren, die Datei STOCK vom Kindle löschen oder KUAL verwenden.
+Chiudere Palmo e tornare all'interfaccia Kindle?	Palmo schließen und zur Kindle-Oberfläche zurückkehren?
+Continua	Weiter
+Avvio diretto attivo: al prossimo riavvio il Kindle si accenderà in Palmo	Direktstart aktiv: Beim nächsten Neustart startet der Kindle in Palmo
+Avvio diretto disattivato	Direktstart deaktiviert
+Operazione non riuscita	Vorgang fehlgeschlagen
+All'accensione il Kindle aprirà Palmo invece dell'interfaccia Amazon.\n\nPer tornare indietro: Impostazioni › Torna all'interfaccia Kindle, oppure crea un file STOCK nella memoria del Kindle via USB.	Beim Einschalten öffnet der Kindle Palmo statt der Amazon-Oberfläche.\n\nZurück: Einstellungen › Zur Kindle-Oberfläche, oder per USB eine Datei STOCK auf dem Kindle anlegen.
+Attiva	Aktivieren
+Mai (solo con il tasto)	Nie (nur mit der Taste)
+Dopo %d minuti	Nach %d Minuten
+Mai	Nie
+Standby automatico	Automatischer Standby
+Chiaro	Hell
+Scuro	Dunkel
+Contrasto alto	Hoher Kontrast
+Piccolo	Klein
+Normale	Normal
+Grande	Groß
+Tema	Design
+Riapro Palmo…	Palmo wird neu gestartet…
+Dimensione del testo	Textgröße
+Lingua	Sprache
+SSH via cavo attivo: root@192.168.15.244 (si spegne da solo dopo 5 minuti senza connessioni)	SSH über Kabel aktiv: root@192.168.15.244 (schaltet sich nach 5 Minuten ohne Verbindung ab)
+Modalità chiavetta USB	USB-Speichermodus
+Attivo la rete USB	USB-Netzwerk wird aktiviert
+Torno in modalità chiavetta	Zurück zum USB-Speichermodus
+Riavvio…	Neustart…
+Spegnimento…	Wird ausgeschaltet…
+Riavviare il Kindle?	Kindle neu starten?
+Riavvia	Neu starten
+Spegnere il Kindle?	Kindle ausschalten?
+Spegni	Ausschalten
+(vuoto)	(leer)
+Disattivato	Aus
+Non connesso	Nicht verbunden
+LUCE FRONTALE	BELEUCHTUNG
+Avvio diretto in Palmo	Direkt in Palmo starten
+Il Kindle si accende direttamente in Palmo	Der Kindle startet direkt in Palmo
+Telemetria Amazon	Amazon-Telemetrie
+Bloccata (servizi spenti, domini bloccati)	Blockiert (Dienste aus, Domains gesperrt)
+Non bloccata	Nicht blockiert
+Aggiornamenti Amazon	Amazon-Updates
+Bloccati	Blockiert
+Attivi	Aktiv
+Account e sincronizzazione Amazon	Amazon-Konto und Synchronisierung
+Consegna e sincronizzazione dei libri Amazon	Zustellung und Synchronisierung von Amazon-Büchern
+Versione %s%s	Version %s%s
+ · disponibile un aggiornamento	 · Update verfügbar
+Canale beta	Beta-Kanal
+Ricevi anche le versioni di prova	Auch Testversionen erhalten
+Catalogo dello Store	Store-Katalog
+Token GitHub	GitHub-Token
+Impostato	Festgelegt
+Non impostato (60 richieste/ora)	Nicht festgelegt (60 Anfragen/Stunde)
+SSH via cavo USB	SSH über USB-Kabel
+SISTEMA	SYSTEM
+Info	Info
+Registro di Palmo	Palmo-Protokoll
+Torna all'interfaccia Kindle	Zur Kindle-Oberfläche
+Dispositivo	Gerät
+Firmware Amazon	Amazon-Firmware
+ · in carica	 · wird geladen
+Batteria	Akku
+%d MB liberi	%d MB frei
+Memoria	Speicher
+Modalità	Modus
+Avvio diretto	Direktstart
+Ospite (avviato da KUAL)	Gast (aus KUAL gestartet)
+LICENZE	LIZENZEN
+Palmo è software libero (GPLv3). Usa LVGL (MIT), FBInk (GPLv3), stb_truetype (pubblico dominio) e lodepng (zlib). I font Amazon Ember sono quelli già presenti nel Kindle.	Palmo ist freie Software (GPLv3). Verwendet LVGL (MIT), FBInk (GPLv3), stb_truetype (gemeinfrei) und lodepng (zlib). Die Amazon-Ember-Schriften sind die bereits auf dem Kindle vorhandenen.
+Nessuna descrizione	Keine Beschreibung
+In evidenza	Empfohlen
+App per Kindle selezionate e verificate.	Ausgewählte und geprüfte Kindle-Apps.
+Carico il catalogo	Katalog wird geladen
+Risultati da GitHub (solo progetti per Kindle). Verifica sempre l'autore prima di installare.	Ergebnisse von GitHub (nur Kindle-Projekte). Vor der Installation immer den Autor prüfen.
+Cerco su GitHub	Suche auf GitHub
+Cerca app per Kindle	Kindle-Apps suchen
+Cerco il repository	Repository wird gesucht
+Repository (utente/nome)	Repository (Benutzer/Name)
+Installate	Installiert
+Nessuna app installata dallo Store	Keine Apps aus dem Store installiert
+Download e installazione	Herunterladen und installieren
+«%s» non fa parte del catalogo verificato. Le app hanno accesso completo al Kindle: installa solo se ti fidi di %s.	„%s“ ist nicht im geprüften Katalog. Apps haben vollen Zugriff auf den Kindle: nur installieren, wenn du %s vertraust.
+Installa	Installieren
+Rimozione	Entfernen
+Rimuovere «%s» dal Kindle?	„%s“ vom Kindle entfernen?
+Descrizione	Beschreibung
+Stelle	Sterne
+Origine	Quelle
+Catalogo verificato di Palmo	Geprüfter Palmo-Katalog
+GitHub (non verificata)	GitHub (nicht geprüft)
+App per Kindle selezionate	Ausgewählte Kindle-Apps
+Cerca su GitHub	Auf GitHub suchen
+Estensioni KUAL e app per Kindle	KUAL-Erweiterungen und Kindle-Apps
+Aggiungi un repository	Repository hinzufügen
+Scrivi utente/nome di un progetto GitHub	Benutzer/Name eines GitHub-Projekts eingeben
+SUL TUO KINDLE	AUF DEINEM KINDLE
+Aggiorna o rimuovi le app dello Store	Store-Apps aktualisieren oder entfernen
+Aggiornamento di Palmo	Palmo-Update
+Installare Palmo %s? Palmo si riavvierà; se la nuova versione non parte torna da sola alla precedente.	Palmo %s installieren? Palmo startet neu; startet die neue Version nicht, kehrt es automatisch zur vorherigen zurück.
+Aggiornamento app	App-Update
+Versione %s disponibile (installata %s)	Version %s verfügbar (installiert %s)
+Scarica e installa	Herunterladen und installieren
+Palmo %s è aggiornato	Palmo %s ist aktuell
+Nessun aggiornamento	Keine Updates
+APP DELLO STORE	STORE-APPS
+%s → %s · tocca per aggiornare	%s → %s · zum Aktualisieren tippen
+Tutte le app sono aggiornate	Alle Apps sind aktuell
+Controllo aggiornamenti	Suche nach Updates
+Scarico KOReader (circa 60 MB)	KOReader wird geladen (ca. 60 MB)
+Per leggere i libri Palmo usa KOReader: legge EPUB, PDF, MOBI/AZW3 senza DRM, CBZ, FB2 e DjVu.	Zum Lesen nutzt Palmo KOReader: liest EPUB, PDF, MOBI/AZW3 ohne DRM, CBZ, FB2 und DjVu.
+Installa KOReader	KOReader installieren
+I libri vanno copiati via USB nella cartella documents del Kindle.	Bücher per USB in den Ordner documents des Kindle kopieren.
+Benvenuto	Willkommen
+Palmo è pronto. Tre passi per iniziare:	Palmo ist bereit. Drei Schritte zum Start:
+Serve per lo Store e gli aggiornamenti	Für Store und Updates nötig
+1. Wi-Fi	1. WLAN
+1. Collegati al Wi-Fi	1. Mit WLAN verbinden
+2. Lettore di libri	2. E-Book-Leser
+2. Installa KOReader	2. KOReader installieren
+KOReader è installato	KOReader ist installiert
+Per leggere EPUB, PDF, MOBI e fumetti	Für EPUB, PDF, MOBI und Comics
+3. Avvio diretto	3. Direktstart
+Il Kindle si accende in Palmo	Der Kindle startet in Palmo
+Impostazioni › Avvio e standby	Einstellungen › Start und Standby
+DA SAPERE	GUT ZU WISSEN
+• Per tornare a Palmo chiudi l'app dal suo menu (KOReader: Menu › Esci) o tieni premuto l'angolo in alto a sinistra.\n• Tieni premuta un'icona per informazioni o per rimuovere l'app.\n• Telemetria e aggiornamenti automatici di Amazon sono bloccati.	• Um zu Palmo zurückzukehren, die App über ihr Menü schließen (KOReader: Menü › Beenden) oder die obere linke Ecke gedrückt halten.\n• Ein Symbol gedrückt halten für Infos oder zum Entfernen der App.\n• Amazon-Telemetrie und automatische Updates sind blockiert.
+Inizia	Los geht's
+Repository degli aggiornamenti non impostato (Impostazioni › Aggiornamenti e Store)	Update-Repository nicht festgelegt (Einstellungen › Updates und Store)
+Nessuna release pubblicata	Kein Release veröffentlicht
+La release %s non contiene il pacchetto di Palmo	Release %s enthält kein Palmo-Paket
+Pacchetto danneggiato (SHA-256 non corrisponde): aggiornamento annullato	Paket beschädigt (SHA-256 stimmt nicht): Update abgebrochen
+Pacchetto non valido	Ungültiges Paket
+Palmo %s installato. Riavvio di Palmo…	Palmo %s installiert. Palmo wird neu gestartet…
+protetta	geschützt
+aperta	offen
+La versione %s è stata scartata: non partiva (3 avvii falliti)	Version %s wurde verworfen: Sie startete nicht (3 Fehlstarts)
+La versione %s non è più disponibile: Palmo %s è aggiornato	Version %s ist nicht mehr verfügbar: Palmo %s ist aktuell
+Impossibile attivare la nuova versione (memoria piena o in sola lettura)	Neue Version konnte nicht aktiviert werden (Speicher voll oder schreibgeschützt)
+Fuso orario	Zeitzone
+Roma	Rom
+Londra	London
+Lisbona	Lissabon
+Parigi	Paris
+Berlino	Berlin
+Madrid	Madrid
+Atene	Athen
+Mosca	Moskau
+New York	New York
+Chicago	Chicago
+Denver	Denver
+Los Angeles	Los Angeles
+San Paolo	São Paulo
+Nuova Delhi	Neu-Delhi
+Pechino	Peking
+Tokyo	Tokio
+Sydney	Sydney
+UTC (ora universale)	UTC (Weltzeit)
+standby dopo %d min	Standby nach %d Min
+standby solo con il tasto	Standby nur per Taste
+Avvio normale	Normaler Start
+Telemetria e aggiornamenti Amazon bloccati	Amazon-Telemetrie und -Updates blockiert
+Telemetria Amazon non bloccata	Amazon-Telemetrie nicht blockiert
+Aspetto	Darstellung
+Scuro inverte i colori (comodo al buio); Contrasto alto rende i testi più neri. La dimensione del testo riapre Palmo.	Dunkel kehrt die Farben um (praktisch im Dunkeln); Hoher Kontrast macht Texte schwärzer. Die Textgröße startet Palmo neu.
+Lingua e ora	Sprache und Zeit
+Avvio e standby	Start und Standby
+Il tasto di accensione mette sempre in standby e risveglia.	Die Ein-/Aus-Taste schaltet immer in den Standby und weckt auf.
+Privacy	Datenschutz
+Gli aggiornamenti automatici di Amazon restano bloccati perché potrebbero togliere il jailbreak.	Automatische Amazon-Updates bleiben blockiert, da sie den Jailbreak entfernen könnten.
+Aggiornamenti e Store	Updates und Store
+AVANZATE	ERWEITERT
+Sviluppatore	Entwickler
+Copia la tua chiave pubblica in palmo/rete/authorized_keys (via USB). Se nessuno è collegato, dopo 5 minuti torna la modalità chiavetta USB.	Kopiere deinen öffentlichen Schlüssel nach palmo/rete/authorized_keys (per USB). Ohne Verbindung kehrt nach 5 Minuten der USB-Speichermodus zurück.
+Estensioni	Erweiterungen
+Per tornare a Palmo chiudi l'app dal suo menu (KOReader: Menu › Esci). Le app che non bloccano il touch si chiudono anche tenendo premuto l'angolo in alto a sinistra.	Um zu Palmo zurückzukehren, die App über ihr Menü schließen (KOReader: Menü › Beenden). Apps, die den Touchscreen nicht sperren, schließen sich auch durch Gedrückthalten der oberen linken Ecke.
+Reinstalla	Neu installieren
+Stato	Status
+Già sul Kindle (installata a mano)	Bereits auf dem Kindle (manuell installiert)
+Questo repository non contiene un'app per Kindle riconoscibile (app.json, estensione KUAL o pacchetto per /mnt/us).	Dieses Repository enthält keine erkennbare Kindle-App (app.json, KUAL-Erweiterung oder Paket für /mnt/us).
+Fuso di Amazon	Amazon-Zeitzone
+SSH via cavo USB attivo	SSH über USB-Kabel an
+SSH via cavo USB spento	SSH über USB-Kabel aus
+Catalogo incluso	Mitgelieferter Katalog
+«%s» è già sul Kindle, installata a mano. Sostituirla con l'ultima versione?	„%s“ ist bereits manuell auf dem Kindle installiert. Durch die neueste Version ersetzen?

@@ -1,0 +1,15 @@
+{
+  "items": [
+    {
+      "name": "Palmo",
+      "priority": -1000,
+      "items": [
+        { "name": "Apri Palmo", "priority": 1, "action": "/bin/sh", "params": "/mnt/us/palmo/sistema/palmo-dev.sh", "exitmenu": true },
+        { "name": "Installa o ripara Palmo", "priority": 2, "action": "/bin/sh", "params": "/mnt/us/palmo/sistema/installa.sh", "exitmenu": true },
+        { "name": "Avvio diretto: attiva", "priority": 3, "action": "/bin/sh", "params": "/mnt/us/palmo/sistema/avvio-diretto.sh attiva", "exitmenu": false, "status": true },
+        { "name": "Avvio diretto: disattiva", "priority": 4, "action": "/bin/sh", "params": "/mnt/us/palmo/sistema/avvio-diretto.sh disattiva", "exitmenu": false, "status": true },
+        { "name": "Disinstalla Palmo (riavvia)", "priority": 9, "action": "/bin/sh", "params": "/mnt/us/palmo/sistema/disinstalla.sh", "exitmenu": true }
+      ]
+    }
+  ]
+}
