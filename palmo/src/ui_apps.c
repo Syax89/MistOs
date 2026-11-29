@@ -33,7 +33,7 @@ void screen_app_actions(app_t *a)
         cur_action[i] = i;
         ui_row(g, a->actions[i].name, NULL, action_click, &cur_action[i]);
     }
-    ui_footer(c, _("Per tornare a Palmo chiudi l'app dal suo menu (KOReader: Menu › Esci). Le app che non bloccano il touch si chiudono anche tenendo premuto l'angolo in alto a sinistra."));
+    ui_footer(c, _("Per tornare a MistOs chiudi l'app dal suo menu (KOReader: Menu › Esci). Le app che non bloccano il touch si chiudono anche tenendo premuto l'angolo in alto a sinistra."));
 }
 
 /* ------------------------------------------------------------- scheda info */
@@ -87,7 +87,7 @@ void screen_app_info(app_t *a)
 
     ui_section(c, _("INFORMAZIONI"));
     lv_obj_t *g = ui_group(c);
-    const char *kind = a->kind == APP_SYSTEM ? _("App di sistema") : a->kind == APP_NATIVE ? _("App Palmo") : _("Estensione KUAL");
+    const char *kind = a->kind == APP_SYSTEM ? _("App di sistema") : a->kind == APP_NATIVE ? _("App MistOs") : _("Estensione KUAL");
     ui_row(g, _("Tipo"), kind, NULL, NULL);
     ui_row(g, _("Categoria"), apps_category_label(a->category), NULL, NULL);
     if (a->version && *a->version) ui_row(g, _("Versione"), a->version, NULL, NULL);

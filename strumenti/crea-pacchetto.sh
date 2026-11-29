@@ -1,7 +1,7 @@
 #!/bin/sh
 # Costruisce i pacchetti di Palmo in build/dist/:
 #   palmo-<ver>.tar.gz (+ .sha256)   release per l'aggiornamento interno (da allegare alla release GitHub)
-#   Palmo-<ver>-installer.zip        da scompattare nella radice del Kindle via USB
+#   MistOs-<ver>-installer.zip        da scompattare nella radice del Kindle via USB
 # Uso: strumenti/crea-pacchetto.sh   (la versione è in palmo/VERSION)
 set -e
 R=$(cd "$(dirname "$0")/.." && pwd)
@@ -34,10 +34,10 @@ cp -R sistema "$I/palmo/sistema"
 mkdir -p "$I/palmo/rete/bin" && cp "$R/build/dropbearmulti" "$I/palmo/rete/bin/"
 cp catalogo.json "$I/palmo/"
 cp -R kual/palmo "$I/extensions/palmo"
-cp "$R/docs/INSTALLAZIONE.md" "$I/LEGGIMI-Palmo.txt" 2>/dev/null || true
+cp "$R/docs/INSTALLAZIONE.md" "$I/LEGGIMI-MistOs.txt" 2>/dev/null || true
 find "$I" -name '._*' -delete; find "$I" -name '.DS_Store' -delete
-rm -f "$DIST/Palmo-$VER-installer.zip"
-( cd "$I" && zip -qr -X "$DIST/Palmo-$VER-installer.zip" . )
+rm -f "$DIST/MistOs-$VER-installer.zip"
+( cd "$I" && zip -qr -X "$DIST/MistOs-$VER-installer.zip" . )
 
 ls -la "$DIST" | grep -- "$VER"
 cat "$DIST/palmo-$VER.tar.gz.sha256"

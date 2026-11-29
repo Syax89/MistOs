@@ -12,12 +12,12 @@
 Impostazioni → Sviluppatore → **SSH via cavo USB** (oppure `sh /mnt/us/palmo/sistema/rete.sh attiva`).
 - Copia prima la tua chiave pubblica in `palmo/rete/authorized_keys` (via USB, modalità chiavetta).
 - La rete USB la commuta `volumd` di Amazon (`useUsbForNetwork`), lo stesso meccanismo di USBNetwork.
-- SSH = dropbear compilato da Palmo (`strumenti/compila-dropbear.sh`, statico, 570 KB), in ascolto
+- SSH = dropbear compilato da MistOs (`strumenti/compila-dropbear.sh`, statico, 570 KB), in ascolto
   solo su `192.168.15.244:22`, **solo chiavi** (password disattivate in compilazione), chiavi host
   generate sul Kindle (`/var/local/palmo/rete/`).
 - Ogni 5 minuti, se nessuno è collegato (o dropbear non gira più), torna da solo in modalità
   chiavetta USB; le sessioni morte (cavo staccato) le chiude il keepalive (`-K 30`).
-- Mentre una sessione SSH è collegata Palmo **non va in standby per inattività** (il tasto sì):
+- Mentre una sessione SSH è collegata MistOs **non va in standby per inattività** (il tasto sì):
   prima il Kindle si addormentava durante il lavoro in SSH e la rete USB spariva.
 - Non parte da solo all'accensione: niente rischio di restare senza modalità chiavetta.
   Per i test di riavvio: `touch /mnt/us/palmo/rete/ssh-al-prossimo-avvio` lo attiva **una volta**
@@ -43,7 +43,7 @@ lodepng, file system stdio con lettera `A:`).
 
 ```sh
 strumenti/ks 'comando'                 # esegue un comando sul Kindle via SSH
-strumenti/ks '/mnt/us/palmo/sistema/palmo-dev.sh &'   # avvia Palmo in modalità ospite
+strumenti/ks '/mnt/us/palmo/sistema/palmo-dev.sh &'   # avvia MistOs in modalità ospite
 strumenti/schermata [file.png]         # screenshot dello schermo e-ink
 strumenti/tocca X Y                    # tocco simulato (coordinate schermo 1072×1448)
 strumenti/tocca X Y lungo              # pressione lunga
@@ -65,7 +65,7 @@ provato a mano.
 
 ## Collaudo automatico
 
-`strumenti/collaudo.sh` (19 passi) installa la build corrente e riavvia Palmo, poi controlla
+`strumenti/collaudo.sh` (19 passi) installa la build corrente e riavvia MistOs, poi controlla
 **quale pagina è davvero aperta** (dal registro) a ogni passo: benvenuto → Inizia → home →
 Impostazioni → Wi-Fi → Store → catalogo → installazione e rimozione di un'app → lingua inglese →
 tema scuro con testo grande → contrasto alto; infine niente errori nel registro, memoria, chiusura

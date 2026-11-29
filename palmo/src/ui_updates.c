@@ -29,11 +29,11 @@ static void install_done(void *a)
     ui_toast("%s", msg);
     if (check_ok) { palmo_exit_code = PALMO_RESTART_CODE; palmo_quit = true; }
 }
-static void install_confirm(bool ok, void *u) { if (ok) job_run(_("Aggiornamento di Palmo"), install_work, install_done, NULL); }
+static void install_confirm(bool ok, void *u) { if (ok) job_run(_("Aggiornamento di MistOs"), install_work, install_done, NULL); }
 static void install_click(lv_event_t *e)
 {
     char m[200];
-    snprintf(m, sizeof m, _("Installare Palmo %s? Palmo si riavvierà; se la nuova versione non parte torna da sola alla precedente."), info.version);
+    snprintf(m, sizeof m, _("Installare MistOs %s? MistOs si riavvierà; se la nuova versione non parte torna da sola alla precedente."), info.version);
     ui_confirm(m, _("Aggiorna"), _("Annulla"), install_confirm, NULL);
 }
 
@@ -60,14 +60,14 @@ static void check_done(void *a)
     lv_obj_clean(box);
     lv_obj_t *g = ui_group(box);
     char sub[200];
-    if (!check_ok) ui_row(g, "Palmo", err, NULL, NULL);
+    if (!check_ok) ui_row(g, "MistOs", err, NULL, NULL);
     else if (info.available) {
         snprintf(sub, sizeof sub, _("Versione %s disponibile (installata %s)"), info.version, updater_current());
-        ui_row(g, _("Aggiornamento di Palmo"), sub, NULL, NULL);
+        ui_row(g, _("Aggiornamento di MistOs"), sub, NULL, NULL);
         if (info.notes[0]) ui_label(box, info.notes, FONT_S);
         ui_primary_button(box, trs(LV_SYMBOL_DOWNLOAD "  ", "Scarica e installa"), install_click, NULL);
     } else {
-        snprintf(sub, sizeof sub, _("Palmo %s è aggiornato"), updater_current());
+        snprintf(sub, sizeof sub, _("MistOs %s è aggiornato"), updater_current());
         ui_row(g, trs(LV_SYMBOL_OK "  ", "Nessun aggiornamento"), sub, NULL, NULL);
     }
     ui_section(box, _("APP DELLO STORE"));
@@ -106,7 +106,7 @@ void screen_books(void)
         return;
     }
     lv_obj_t *c = ui_page_push(_("Libri"));
-    ui_label(c, _("Per leggere i libri Palmo usa KOReader: legge EPUB, PDF, MOBI/AZW3 senza DRM, CBZ, FB2 e DjVu."), FONT_M);
+    ui_label(c, _("Per leggere i libri MistOs usa KOReader: legge EPUB, PDF, MOBI/AZW3 senza DRM, CBZ, FB2 e DjVu."), FONT_M);
     ui_primary_button(c, trs(LV_SYMBOL_DOWNLOAD "  ", "Installa KOReader"), ko_install, NULL);
     ui_footer(c, _("I libri vanno copiati via USB nella cartella documents del Kindle."));
 }

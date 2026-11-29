@@ -42,7 +42,7 @@ bool net_download(const char *url, const char *dest, char *err, int errlen)
     int n = 0;
     argv[n++] = "curl"; argv[n++] = "-fsSL"; argv[n++] = "--retry"; argv[n++] = "2";
     argv[n++] = "--connect-timeout"; argv[n++] = "20"; argv[n++] = "--max-time"; argv[n++] = "900";
-    argv[n++] = "-A"; argv[n++] = "Palmo/" PALMO_VERSION;
+    argv[n++] = "-A"; argv[n++] = "MistOs/" PALMO_VERSION;
     add_auth(url, argv, &n, hdr, sizeof hdr);
     argv[n++] = "-o"; argv[n++] = (char *)dest; argv[n++] = (char *)url; argv[n] = NULL;
     char *out = NULL;
@@ -66,7 +66,7 @@ char *github_api(const char *path, char *err, int errlen)
     argv[n++] = "curl"; argv[n++] = "-sSL"; argv[n++] = "--connect-timeout"; argv[n++] = "20";
     argv[n++] = "--max-time"; argv[n++] = "60";
     argv[n++] = "-H"; argv[n++] = "Accept: application/vnd.github+json";
-    argv[n++] = "-A"; argv[n++] = "Palmo/" PALMO_VERSION;
+    argv[n++] = "-A"; argv[n++] = "MistOs/" PALMO_VERSION;
     add_auth(url, argv, &n, hdr, sizeof hdr);
     argv[n++] = url; argv[n] = NULL;
     char *out = NULL;

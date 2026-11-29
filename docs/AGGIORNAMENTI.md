@@ -1,9 +1,9 @@
 # Aggiornamenti
 
-## Aggiornamento di Palmo (A/B con ripristino automatico)
+## Aggiornamento di MistOs (A/B con ripristino automatico)
 
-1. Palmo controlla l'ultima release del repository [Syax89/MistOs](https://github.com/Syax89/MistOs)
-   (si cambia in **Impostazioni › Aggiornamenti e Store › Repository di Palmo**, `config.json: repo_palmo`),
+1. MistOs controlla l'ultima release del repository [Syax89/MistOs](https://github.com/Syax89/MistOs)
+   (si cambia in **Impostazioni › Aggiornamenti e Store › Repository di MistOs**, `config.json: repo_palmo`),
    all'avvio (dopo 20 s, se c'è Wi-Fi) e una volta al giorno.
    Canale `stabile` = solo release; `beta` = anche pre-release.
 2. Se la versione è più recente compare l'icona ⟳ nella barra di stato e la schermata
@@ -14,7 +14,7 @@
    - estrae in `versioni/<v>/` senza toccare la versione in uso;
    - aggiorna gli script in `palmo/sistema/` e il catalogo;
    - `versioni/precedente` ← versione attuale, `versioni/attuale` ← `<v>`;
-   - Palmo esce con codice 42 e lo script di avvio lo riapre con la nuova versione.
+   - MistOs esce con codice 42 e lo script di avvio lo riapre con la nuova versione.
 4. Se la nuova versione cade **3 volte di fila entro un minuto**, `avvio.sh` rimette la
    precedente; `versioni/scartata` ricorda quella non riuscita e l'updater **non la ripropone**.
 5. Se l'avvio diretto è attivo e `sistema/palmo.conf` è cambiato, `avvio-diretto.sh aggiorna`
@@ -48,10 +48,10 @@ con l'ultima release; un tocco reinstalla.
 # 1. aggiorna palmo/VERSION (es. 0.2.0)
 # 2. costruisci i pacchetti
 strumenti/crea-pacchetto.sh
-# -> build/dist/palmo-0.2.0.tar.gz, palmo-0.2.0.tar.gz.sha256, Palmo-0.2.0-installer.zip
+# -> build/dist/palmo-0.2.0.tar.gz, palmo-0.2.0.tar.gz.sha256, MistOs-0.2.0-installer.zip
 # 3. crea la release GitHub con tag v0.2.0 e allega i TRE file
 gh release create v0.2.0 build/dist/palmo-0.2.0.tar.gz build/dist/palmo-0.2.0.tar.gz.sha256 \
-   build/dist/Palmo-0.2.0-installer.zip --title "Palmo 0.2.0" --notes "Novità…"
+   build/dist/MistOs-0.2.0-installer.zip --title "MistOs 0.2.0" --notes "Novità…"
 ```
 
 Contenuto di `palmo-<v>.tar.gz`: `bin/palmo`, `sistema/`, `catalogo.json`, `VERSION`.

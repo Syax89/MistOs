@@ -1,7 +1,7 @@
-# MistOs — Palmo per Kindle
+# MistOs
 
-**Palmo** è un launcher a griglia per Kindle jailbreakkati, in stile Palm OS / iOS. Il Kindle si accende
-direttamente in Palmo: app con icone, Store per installare app da GitHub ed estensioni KUAL,
+**MistOs** è un launcher a griglia per Kindle jailbreakkati, in stile Palm OS / iOS. Il Kindle si accende
+direttamente in MistOs: app con icone, Store per installare app da GitHub ed estensioni KUAL,
 Impostazioni, aggiornamenti interni e un firmware alleggerito senza telemetria Amazon.
 Interfaccia in 5 lingue (it, en, de, fr, es), temi chiaro/scuro/contrasto alto, SSH via cavo
 attivabile dalle Impostazioni, modalità chiavetta USB automatica.
@@ -12,6 +12,10 @@ attivabile dalle Impostazioni, modalità chiavetta USB automatica.
 | Linguaggio | C (LVGL 9.3 per l'interfaccia, FBInk per l'e-ink), eseguibile ARM statico |
 | Licenza | GPLv3 |
 
+> Il progetto si chiamava **Palmo**: per compatibilità con le installazioni esistenti le cartelle
+> (`palmo/`, `/mnt/us/palmo`, `extensions/palmo`), il binario `palmo` e il pacchetto degli
+> aggiornamenti (`palmo-<versione>.tar.gz`) mantengono quel nome.
+
 ## Documentazione
 
 | Documento | Contenuto |
@@ -20,7 +24,7 @@ attivabile dalle Impostazioni, modalità chiavetta USB automatica.
 | [docs/INSTALLAZIONE.md](docs/INSTALLAZIONE.md) | Installare, attivare l'avvio diretto, disinstallare |
 | [docs/USO.md](docs/USO.md) | Guida all'uso: home, app, Store, Impostazioni, standby |
 | [docs/RECUPERO.md](docs/RECUPERO.md) | Cosa fare se qualcosa va storto (file STOCK, SSH, backup) |
-| [docs/ARCHITETTURA.md](docs/ARCHITETTURA.md) | Come è fatto Palmo dentro |
+| [docs/ARCHITETTURA.md](docs/ARCHITETTURA.md) | Come è fatto MistOs dentro |
 | [docs/PRIVACY.md](docs/PRIVACY.md) | Debloat: servizi spenti, domini bloccati, come si annulla |
 | [docs/STORE.md](docs/STORE.md) | Come lo Store trova e installa le app; formato `app.json` per sviluppatori |
 | [docs/AGGIORNAMENTI.md](docs/AGGIORNAMENTI.md) | Aggiornamento interno A/B, come pubblicare una release |
@@ -31,7 +35,7 @@ attivabile dalle Impostazioni, modalità chiavetta USB automatica.
 ## Struttura del repository
 
 ```
-palmo/            sorgenti di Palmo
+palmo/            sorgenti di MistOs
   src/            codice C (interfaccia, Store, updater, hardware)
   sistema/        script per il Kindle (avvio, debloat, installer)
   kual/palmo/     estensione KUAL (avvio da KUAL e installer)

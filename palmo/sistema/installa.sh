@@ -11,7 +11,7 @@ mkdir -p $PALMO/log $PALMO/stato $PALMO/apps $PALMO/tmp
 exec >> $LOG 2>&1
 echo "=== $(date '+%F %T') installazione"
 
-schermo 30 "Palmo: installazione in corso..."
+schermo 30 "MistOs: installazione in corso..."
 
 # 1. dispositivo
 FW=$(cat /etc/prettyversion.txt 2>/dev/null)
@@ -28,7 +28,7 @@ if [ -n "$NUOVA" ] && [ -x "$PALMO/versioni/$NUOVA/bin/palmo" ]; then
     echo "$NUOVA" > $PALMO/versioni/attuale
     echo "versione: $NUOVA"
 fi
-[ -n "$(palmo_binario)" ] || { schermo 32 "Errore: binario di Palmo mancante"; exit 1; }
+[ -n "$(palmo_binario)" ] || { schermo 32 "Errore: binario di MistOs mancante"; exit 1; }
 chmod +x $PALMO/sistema/*.sh $PALMO/versioni/*/bin/palmo 2>/dev/null
 
 # 3. privacy (idempotente: riapplicarla non fa danni)
@@ -40,6 +40,6 @@ if [ ! -f $PALMO/stato/installato ]; then
 fi
 date '+%F %T' > $PALMO/stato/installato
 
-schermo 34 "Fatto. Apro Palmo..."
+schermo 34 "Fatto. Apro MistOs..."
 sleep 2
 exec /bin/sh $PALMO/sistema/palmo-dev.sh

@@ -23,7 +23,7 @@ killall palmo palmo-ospite 2>/dev/null
 sleep 1
 # subito: senza Palmo questo file lascerebbe il Kindle senza interfaccia (ripetuto prima del riavvio)
 rm -f /mnt/us/DONT_START_FRAMEWORK; sync
-schermo 30 "Palmo: disinstallazione..."
+schermo 30 "MistOs: disinstallazione..."
 # la rete USB (SSH via cavo) si spegne solo alla FINE: spegnerla ora potrebbe dare la memoria al
 # computer (cavo collegato) e far fallire tutti i passi che seguono, che leggono /mnt/us
 RETE=$(/bin/sh $PALMO/sistema/rete.sh stato 2>/dev/null)
@@ -41,7 +41,7 @@ sync; mntroot ro >/dev/null 2>&1
 rm -f /mnt/us/STOCK /var/local/palmo/avvii-senza-successo /var/local/palmo-crash
 rm -rf /mnt/us/extensions/palmo
 mv $PALMO /mnt/us/palmo-rimosso-$(date +%Y%m%d-%H%M%S)
-schermo 32 "Palmo rimosso. Riavvio fra 5 secondi..."
+schermo 32 "MistOs rimosso. Riavvio fra 5 secondi..."
 sleep 5
 # di nuovo, subito prima del riavvio: senza Palmo questo file lascerebbe il Kindle senza interfaccia
 rm -f /mnt/us/DONT_START_FRAMEWORK

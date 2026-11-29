@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <extension>
   <information>
-    <name>Palmo</name>
+    <name>MistOs</name>
     <version>1</version>
-    <author>Palmo</author>
+    <author>MistOs</author>
     <id>palmo</id>
   </information>
   <menus>

@@ -25,14 +25,14 @@ Senza release: si usa l'ultimo stato del ramo principale (versione `ramo@data`).
 
 | Trovato nell'archivio | Tipo | Dove va |
 |---|---|---|
-| `app.json` (fino a 4 livelli) | app Palmo | `/mnt/us/palmo/apps/<id>/` |
+| `app.json` (fino a 4 livelli) | app MistOs | `/mnt/us/palmo/apps/<id>/` |
 | cartella `extensions/` (eventualmente dentro una cartella) | pacchetto "da radice" (es. KOReader, KindleCron) | ogni voce di `extensions/` in `/mnt/us/extensions/`, le altre cartelle in `/mnt/us/` (mai `documents`, `system`, `palmo`) |
 | `config.xml` | estensione KUAL | `/mnt/us/extensions/<nome>/` |
 
 Ogni installazione è registrata in `stato/installate.json` con i percorsi creati: la rimozione
 cancella solo quelli. Aggiornare = reinstallare l'ultima release.
 
-## Formato `app.json` (per chi sviluppa app per Palmo)
+## Formato `app.json` (per chi sviluppa app per MistOs)
 
 ```json
 {
@@ -47,14 +47,14 @@ cancella solo quelli. Aggiornare = reinstallare l'ultima release.
 ```
 
 - `avvia`: comando relativo alla cartella dell'app (o assoluto), eseguito con `sh -c`.
-- `icona`: PNG, idealmente 140×140 in scala di grigi; senza icona Palmo usa le iniziali.
-- `richiede: ["x"]`: l'app usa X11/GTK (Palmo riattiva il gestore finestre).
-- L'app ha tutto lo schermo; per disegnare si può usare FBInk o `eips`. Quando termina, Palmo
-  ridisegna. L'utente può sempre tornare a Palmo tenendo premuto l'angolo in alto a sinistra.
+- `icona`: PNG, idealmente 140×140 in scala di grigi; senza icona MistOs usa le iniziali.
+- `richiede: ["x"]`: l'app usa X11/GTK (MistOs riattiva il gestore finestre).
+- L'app ha tutto lo schermo; per disegnare si può usare FBInk o `eips`. Quando termina, MistOs
+  ridisegna. L'utente può sempre tornare a MistOs tenendo premuto l'angolo in alto a sinistra.
 - Pubblicazione: release GitHub con uno zip che contiene la cartella con `app.json`.
   Aggiungi il topic `palmo-app` o `kindle` per farla trovare dalla ricerca.
 
-Le estensioni KUAL funzionano senza modifiche: Palmo legge `config.xml` + `menu.json`
+Le estensioni KUAL funzionano senza modifiche: MistOs legge `config.xml` + `menu.json`
 (voci annidate, condizioni `if` con `-f`, `-d`, `-ext`, `-m`). Un'icona `icon.png` nella cartella
 dell'estensione viene usata nella griglia.
 

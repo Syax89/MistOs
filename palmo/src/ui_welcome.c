@@ -25,7 +25,7 @@ bool welcome_needed(void) { return !file_exists(WELCOME_FLAG); }
 void screen_welcome(void)
 {
     lv_obj_t *c = ui_page_push(_("Benvenuto"));
-    ui_label(c, _("Palmo è pronto. Tre passi per iniziare:"), FONT_M);
+    ui_label(c, _("MistOs è pronto. Tre passi per iniziare:"), FONT_M);
 
     char essid[96] = "";
     bool wifi = sys_wifi_enabled() && sys_wifi_connected(essid, sizeof essid);
@@ -39,10 +39,10 @@ void screen_welcome(void)
     ui_row(g, ko ? trs(LV_SYMBOL_OK "  ", "2. Lettore di libri") : _("2. Installa KOReader"),
            ko ? _("KOReader è installato") : _("Per leggere EPUB, PDF, MOBI e fumetti"), books_click, NULL);
     ui_row(g, boot ? trs(LV_SYMBOL_OK "  ", "3. Avvio diretto") : _("3. Avvio diretto"),
-           boot ? _("Il Kindle si accende in Palmo") : _("Impostazioni › Avvio e standby"), settings_click, NULL);
+           boot ? _("Il Kindle si accende in MistOs") : _("Impostazioni › Avvio e standby"), settings_click, NULL);
 
     ui_section(c, _("DA SAPERE"));
-    lv_obj_t *tips = ui_label(c, _("• Per tornare a Palmo chiudi l'app dal suo menu (KOReader: Menu › Esci) o tieni premuto l'angolo in alto a sinistra.\n"
+    lv_obj_t *tips = ui_label(c, _("• Per tornare a MistOs chiudi l'app dal suo menu (KOReader: Menu › Esci) o tieni premuto l'angolo in alto a sinistra.\n"
                 "• Tieni premuta un'icona per informazioni o per rimuovere l'app.\n"
                 "• Telemetria e aggiornamenti automatici di Amazon sono bloccati."), FONT_S);
     lv_obj_set_style_pad_hor(tips, 28, 0);   /* allineato al titolo «Da sapere»; nero: va letto */

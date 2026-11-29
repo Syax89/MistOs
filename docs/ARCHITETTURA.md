@@ -1,15 +1,15 @@
-# Architettura di Palmo
+# Architettura di MistOs
 
 ```
 ┌───────────────────────────────────────────────────────────────┐
-│ App esterne: estensioni KUAL, app Palmo (app.json), KOReader  │  processi separati
+│ App esterne: estensioni KUAL, app MistOs (app.json), KOReader  │  processi separati
 ├───────────────────────────────────────────────────────────────┤
 │ palmo  (un solo eseguibile statico, ~2,7 MB)                  │
 │  ui_home     griglia, schede, pagine, barra di stato          │
 │  ui_store    Store          store.c   catalogo/GitHub/install │
 │  ui_settings Impostazioni   sys.c     Wi-Fi, luce, batteria   │
 │  ui_updates  Aggiornamenti  updater.c A/B + rollback          │
-│  launcher    avvio app + gesto "torna a Palmo"                │
+│  launcher    avvio app + gesto "torna a MistOs"                │
 │  power       tasto accensione, standby, inattività            │
 │  ui / hal    stile iOS, LVGL ↔ FBInk (e-ink) ↔ evdev (touch)  │
 ├───────────────────────────────────────────────────────────────┤
@@ -33,16 +33,16 @@
 accensione → lab126_gui (X, fonts) ──started lab126_gui──► palmo.conf
   palmo.conf: contatore avvii · aspetta /mnt/us · STOCK? · copia script in RAM
   → /var/run/palmo/avvio.sh: binario in RAM · bridge (hotfix jailbreak, max 60 s) · ferma X
-  → Palmo
+  → MistOs
 ```
 
 | Rete di sicurezza | Dove | Effetto |
 |---|---|---|
-| Ogni uscita che non avvia Palmo chiama `amazon()` | `palmo.conf` | toglie DONT_START_FRAMEWORK e avvia Java |
-| 4 avvii di fila senza che Palmo resti acceso 60 s | `/var/local/palmo/avvii-senza-successo` | interfaccia Amazon |
+| Ogni uscita che non avvia MistOs chiama `amazon()` | `palmo.conf` | toglie DONT_START_FRAMEWORK e avvia Java |
+| 4 avvii di fila senza che MistOs resti acceso 60 s | `/var/local/palmo/avvii-senza-successo` | interfaccia Amazon |
 | 3 crash rapidi | `/var/local/palmo-crash` | versione precedente, poi Amazon |
 | File `STOCK` | radice del disco Kindle | interfaccia Amazon |
-| Sessione Amazon scelta | `/var/run/palmo-stock-sessione` (RAM) | Palmo non si rilancia fino al riavvio |
+| Sessione Amazon scelta | `/var/run/palmo-stock-sessione` (RAM) | MistOs non si rilancia fino al riavvio |
 | `/mnt/us` non montata (cavo al computer) | `palmo.conf` | aspetta fino a 30 minuti |
 
 Gli script girano da una **copia in RAM** (`/var/run/palmo/`) insieme al binario: se la memoria
@@ -54,9 +54,9 @@ la ferma (`stop lab126_gui`, +165 MB di RAM). Ogni partenza è annotata in
 | Modalità | Come parte | Interfaccia Amazon |
 |---|---|---|
 | **Avvio diretto** | `palmo.conf` → `avvio.sh` | Java non avviato; X fermato |
-| **Ospite** | KUAL → Palmo → Apri (`sistema/palmo-dev.sh`) | messa in pausa (`SIGSTOP`), riparte all'uscita |
+| **Ospite** | KUAL → MistOs → Apri (`sistema/palmo-dev.sh`) | messa in pausa (`SIGSTOP`), riparte all'uscita |
 
-Codici d'uscita di Palmo: 0 = l'utente sceglie l'interfaccia Kindle, 42 = riaprimi (aggiornamento,
+Codici d'uscita di MistOs: 0 = l'utente sceglie l'interfaccia Kindle, 42 = riaprimi (aggiornamento,
 cambio lingua o dimensione del testo), 43 = chiuso da un segnale, altri = crash.
 
 ## Lingue
@@ -64,7 +64,7 @@ cambio lingua o dimensione del testo), 43 = chiuso da un segnale, altri = crash.
 I testi sono in italiano nel codice e passano da `_("...")`. Le traduzioni stanno in
 `lingue/traduzioni.txt` (un blocco per testo); `strumenti/genera-lingue.py` controlla che ogni
 testo sia tradotto e che i segnaposto (`%s`, `%d`) coincidano, poi scrive
-`sistema/lingue/<codice>.txt`. Palmo scarta comunque al caricamento le righe con segnaposto
+`sistema/lingue/<codice>.txt`. MistOs scarta comunque al caricamento le righe con segnaposto
 diversi, quindi un file sbagliato non può farlo chiudere. Lingue: it, en, de, fr, es.
 
 ## Temi
@@ -103,7 +103,7 @@ font all'avvio.
 
 ## Standby
 
-powerd senza l'interfaccia Java ignora il tasto ("Splash screen is on"). Palmo quindi disattiva
+powerd senza l'interfaccia Java ignora il tasto ("Splash screen is on"). MistOs quindi disattiva
 lo standby automatico di powerd (`preventScreenSaver=1`) e lo gestisce da sé (`src/power.c`):
 tasto o 10 minuti di inattività → schermata di riposo → `echo mem > /sys/power/state`;
 il tasto risveglia. Con il cavo USB collegato il kernel rifiuta la sospensione: resta solo la
@@ -113,7 +113,7 @@ schermata di riposo.
 
 `launcher.c` avvia l'app in un nuovo gruppo di processi, smette di disegnare e di leggere il
 touch, e aspetta: l'app termina da sola oppure l'utente tiene premuto **1,2 s nell'angolo in
-alto a sinistra** (gesto "torna a Palmo") e il gruppo viene chiuso. Poi ridisegna tutto.
+alto a sinistra** (gesto "torna a MistOs") e il gruppo viene chiuso. Poi ridisegna tutto.
 
 ## File sul Kindle
 
@@ -124,7 +124,7 @@ alto a sinistra** (gesto "torna a Palmo") e il gruppo viene chiuso. Poi ridisegn
   versioni/<v>/{bin/palmo,sistema,catalogo.json,VERSION}
   versioni/attuale, precedente        versione in uso / di ripiego
   sistema/                            script (copia della versione in uso)
-  apps/<id>/app.json                  app Palmo
+  apps/<id>/app.json                  app MistOs
   stato/                              installate.json, aggiornamento.json, catalogo in cache
   config.json                         impostazioni (repo, canale, token, standby…)
   log/                                palmo.log, avvio.log, app.log, installa.log, debloat.log

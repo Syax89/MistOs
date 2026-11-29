@@ -118,7 +118,7 @@ bool updater_install(char *msg, int msglen)
     char tgz[600], sha[600];
     bool ok = release_assets(rel, tgz, sizeof tgz, sha, sizeof sha);
     json_free(rel);
-    if (!ok) { snprintf(msg, (size_t)msglen, _("La release %s non contiene il pacchetto di Palmo"), ver); return false; }
+    if (!ok) { snprintf(msg, (size_t)msglen, _("La release %s non contiene il pacchetto di MistOs"), ver); return false; }
     /* la versione diventa un nome di cartella: solo [A-Za-z0-9._-], mai "." o ".." */
     bool ver_ok = ver[0] && strcmp(ver, ".") && strcmp(ver, "..");
     for (char *p = ver; *p && ver_ok; p++)
@@ -134,12 +134,12 @@ bool updater_install(char *msg, int msglen)
     bool pending = att && !strcmp(str_trim(att), ver) && !discarded && version_cmp(ver, PALMO_VERSION) > 0;
     free(att);
     if (pending) {
-        snprintf(msg, (size_t)msglen, _("Palmo %s installato. Riavvio di Palmo…"), ver);
+        snprintf(msg, (size_t)msglen, _("MistOs %s installato. Riavvio di MistOs…"), ver);
         return true;
     }
     if (discarded || version_cmp(ver, PALMO_VERSION) <= 0) {
         if (discarded) snprintf(msg, (size_t)msglen, _("La versione %s è stata scartata: non partiva (3 avvii falliti)"), ver);
-        else snprintf(msg, (size_t)msglen, _("La versione %s non è più disponibile: Palmo %s è aggiornato"), ver, PALMO_VERSION);
+        else snprintf(msg, (size_t)msglen, _("La versione %s non è più disponibile: MistOs %s è aggiornato"), ver, PALMO_VERSION);
         /* toglie l'avviso "aggiornamento disponibile" */
         char line[64];
         snprintf(line, sizeof line, "{\"versione\": \"%s\"}\n", PALMO_VERSION);
@@ -209,7 +209,7 @@ bool updater_install(char *msg, int msglen)
     free(out);
     unlink("/var/local/palmo-crash");   /* contatore dei crash di avvio.sh: la nuova versione riparte da zero */
     run_cmd("sync", NULL);
-    snprintf(msg, (size_t)msglen, _("Palmo %s installato. Riavvio di Palmo…"), ver);
+    snprintf(msg, (size_t)msglen, _("MistOs %s installato. Riavvio di MistOs…"), ver);
     log_msg("aggiornato a %s", ver);
     return true;
 }

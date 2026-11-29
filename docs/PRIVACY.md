@@ -14,7 +14,7 @@ Profili: `palmo/sistema/profili/*.lista`.
   per avviare la grafica: spegnerlo blocca il Kindle sul logo.)
 - `demd`, `cmd`, `bridge` (hotfix), `perfd`, `dpmd` non si toccano.
 
-## Profilo `privacy` (sempre attivo con Palmo)
+## Profilo `privacy` (sempre attivo con MistOs)
 
 | Servizio / voce | Cosa fa |
 |---|---|
@@ -48,5 +48,5 @@ sincronizzazione Amazon*.
 | Servizi di telemetria/sync/config remota attivi | 13 | 0 |
 | RAM disponibile con avvio diretto | ~267 MB | ~443 MB (avvio leggero, 29/11/2026) |
 | Java (interfaccia Amazon) all'accensione | sempre | mai (avvio leggero) |
-| Da accensione a Palmo pronto | ~85 s (Amazon parte e viene fermata) | ~30 s |
+| Da accensione a MistOs pronto | ~85 s (Amazon parte e viene fermata) | ~30 s |
 | Porte in ascolto dall'esterno | bloccate dal firewall Amazon su Wi-Fi | invariato |

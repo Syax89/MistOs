@@ -111,11 +111,11 @@ de: Mit Computer verbunden
 fr: Connecté à l'ordinateur
 es: Conectado al ordenador
 
-it: Puoi copiare libri e app nella memoria del Kindle.\nEspelli il Kindle dal computer per tornare a Palmo.
-en: You can copy books and apps to the Kindle's storage.\nEject the Kindle from the computer to return to Palmo.
-de: Du kannst Bücher und Apps auf den Kindle kopieren.\nWirf den Kindle am Computer aus, um zu Palmo zurückzukehren.
-fr: Vous pouvez copier des livres et des apps sur le Kindle.\nÉjectez le Kindle de l'ordinateur pour revenir à Palmo.
-es: Puedes copiar libros y apps en la memoria del Kindle.\nExpulsa el Kindle del ordenador para volver a Palmo.
+it: Puoi copiare libri e app nella memoria del Kindle.\nEspelli il Kindle dal computer per tornare a MistOs.
+en: You can copy books and apps to the Kindle's storage.\nEject the Kindle from the computer to return to MistOs.
+de: Du kannst Bücher und Apps auf den Kindle kopieren.\nWirf den Kindle am Computer aus, um zu MistOs zurückzukehren.
+fr: Vous pouvez copier des livres et des apps sur le Kindle.\nÉjectez le Kindle de l'ordinateur pour revenir à MistOs.
+es: Puedes copiar libros y apps en la memoria del Kindle.\nExpulsa el Kindle del ordenador para volver a MistOs.
 
 it: Download non riuscito (%s)
 en: Download failed (%s)
@@ -279,11 +279,11 @@ de: System-App
 fr: App système
 es: App del sistema
 
-it: App Palmo
-en: Palmo app
-de: Palmo-App
-fr: App Palmo
-es: App de Palmo
+it: App MistOs
+en: MistOs app
+de: MistOs-App
+fr: App MistOs
+es: App de MistOs
 
 it: Estensione KUAL
 en: KUAL extension
@@ -507,23 +507,23 @@ de: Repository gespeichert
 fr: Dépôt enregistré
 es: Repositorio guardado
 
-it: Repository di Palmo
-en: Palmo repository
-de: Palmo-Repository
-fr: Dépôt de Palmo
-es: Repositorio de Palmo
+it: Repository di MistOs
+en: MistOs repository
+de: MistOs-Repository
+fr: Dépôt de MistOs
+es: Repositorio de MistOs
 
-it: Riavviare con l'interfaccia Kindle originale? Per tornare a Palmo cancella il file STOCK dalla memoria del Kindle o usa KUAL.
-en: Restart with the original Kindle interface? To return to Palmo, delete the STOCK file from the Kindle's storage or use KUAL.
-de: Mit der originalen Kindle-Oberfläche neu starten? Um zu Palmo zurückzukehren, die Datei STOCK vom Kindle löschen oder KUAL verwenden.
-fr: Redémarrer avec l'interface Kindle d'origine ? Pour revenir à Palmo, effacez le fichier STOCK du Kindle ou utilisez KUAL.
-es: ¿Reiniciar con la interfaz original del Kindle? Para volver a Palmo, borra el archivo STOCK de la memoria del Kindle o usa KUAL.
+it: Riavviare con l'interfaccia Kindle originale? Per tornare a MistOs cancella il file STOCK dalla memoria del Kindle o usa KUAL.
+en: Restart with the original Kindle interface? To return to MistOs, delete the STOCK file from the Kindle's storage or use KUAL.
+de: Mit der originalen Kindle-Oberfläche neu starten? Um zu MistOs zurückzukehren, die Datei STOCK vom Kindle löschen oder KUAL verwenden.
+fr: Redémarrer avec l'interface Kindle d'origine ? Pour revenir à MistOs, effacez le fichier STOCK du Kindle ou utilisez KUAL.
+es: ¿Reiniciar con la interfaz original del Kindle? Para volver a MistOs, borra el archivo STOCK de la memoria del Kindle o usa KUAL.
 
-it: Chiudere Palmo e tornare all'interfaccia Kindle?
-en: Close Palmo and return to the Kindle interface?
-de: Palmo schließen und zur Kindle-Oberfläche zurückkehren?
-fr: Fermer Palmo et revenir à l'interface Kindle ?
-es: ¿Cerrar Palmo y volver a la interfaz del Kindle?
+it: Chiudere MistOs e tornare all'interfaccia Kindle?
+en: Close MistOs and return to the Kindle interface?
+de: MistOs schließen und zur Kindle-Oberfläche zurückkehren?
+fr: Fermer MistOs et revenir à l'interface Kindle ?
+es: ¿Cerrar MistOs y volver a la interfaz del Kindle?
 
 it: Continua
 en: Continue
@@ -531,11 +531,11 @@ de: Weiter
 fr: Continuer
 es: Continuar
 
-it: Avvio diretto attivo: al prossimo riavvio il Kindle si accenderà in Palmo
-en: Direct boot on: the Kindle will start in Palmo at the next restart
-de: Direktstart aktiv: Beim nächsten Neustart startet der Kindle in Palmo
-fr: Démarrage direct activé : au prochain redémarrage le Kindle s'ouvrira sur Palmo
-es: Arranque directo activado: en el próximo reinicio el Kindle se abrirá en Palmo
+it: Avvio diretto attivo: al prossimo riavvio il Kindle si accenderà in MistOs
+en: Direct boot on: the Kindle will start in MistOs at the next restart
+de: Direktstart aktiv: Beim nächsten Neustart startet der Kindle in MistOs
+fr: Démarrage direct activé : au prochain redémarrage le Kindle s'ouvrira sur MistOs
+es: Arranque directo activado: en el próximo reinicio el Kindle se abrirá en MistOs
 
 it: Avvio diretto disattivato
 en: Direct boot off
@@ -549,11 +549,11 @@ de: Vorgang fehlgeschlagen
 fr: Échec de l'opération
 es: La operación falló
 
-it: All'accensione il Kindle aprirà Palmo invece dell'interfaccia Amazon.\n\nPer tornare indietro: Impostazioni › Torna all'interfaccia Kindle, oppure crea un file STOCK nella memoria del Kindle via USB.
-en: When switched on, the Kindle will open Palmo instead of the Amazon interface.\n\nTo go back: Settings › Return to Kindle interface, or create a STOCK file in the Kindle's storage over USB.
-de: Beim Einschalten öffnet der Kindle Palmo statt der Amazon-Oberfläche.\n\nZurück: Einstellungen › Zur Kindle-Oberfläche, oder per USB eine Datei STOCK auf dem Kindle anlegen.
-fr: Au démarrage, le Kindle ouvrira Palmo au lieu de l'interface Amazon.\n\nPour revenir en arrière : Réglages › Revenir à l'interface Kindle, ou créez un fichier STOCK sur le Kindle via USB.
-es: Al encenderse, el Kindle abrirá Palmo en lugar de la interfaz de Amazon.\n\nPara volver atrás: Ajustes › Volver a la interfaz del Kindle, o crea un archivo STOCK en la memoria del Kindle por USB.
+it: All'accensione il Kindle aprirà MistOs invece dell'interfaccia Amazon.\n\nPer tornare indietro: Impostazioni › Torna all'interfaccia Kindle, oppure crea un file STOCK nella memoria del Kindle via USB.
+en: When switched on, the Kindle will open MistOs instead of the Amazon interface.\n\nTo go back: Settings › Return to Kindle interface, or create a STOCK file in the Kindle's storage over USB.
+de: Beim Einschalten öffnet der Kindle MistOs statt der Amazon-Oberfläche.\n\nZurück: Einstellungen › Zur Kindle-Oberfläche, oder per USB eine Datei STOCK auf dem Kindle anlegen.
+fr: Au démarrage, le Kindle ouvrira MistOs au lieu de l'interface Amazon.\n\nPour revenir en arrière : Réglages › Revenir à l'interface Kindle, ou créez un fichier STOCK sur le Kindle via USB.
+es: Al encenderse, el Kindle abrirá MistOs en lugar de la interfaz de Amazon.\n\nPara volver atrás: Ajustes › Volver a la interfaz del Kindle, o crea un archivo STOCK en la memoria del Kindle por USB.
 
 it: Attiva
 en: Turn on
@@ -627,11 +627,11 @@ de: Design
 fr: Thème
 es: Tema
 
-it: Riapro Palmo…
-en: Restarting Palmo…
-de: Palmo wird neu gestartet…
-fr: Redémarrage de Palmo…
-es: Reiniciando Palmo…
+it: Riapro MistOs…
+en: Restarting MistOs…
+de: MistOs wird neu gestartet…
+fr: Redémarrage de MistOs…
+es: Reiniciando MistOs…
 
 it: Dimensione del testo
 en: Text size
@@ -729,17 +729,17 @@ de: BELEUCHTUNG
 fr: ÉCLAIRAGE
 es: LUZ FRONTAL
 
-it: Avvio diretto in Palmo
-en: Start directly in Palmo
-de: Direkt in Palmo starten
-fr: Démarrer directement sur Palmo
-es: Arrancar directamente en Palmo
+it: Avvio diretto in MistOs
+en: Start directly in MistOs
+de: Direkt in MistOs starten
+fr: Démarrer directement sur MistOs
+es: Arrancar directamente en MistOs
 
-it: Il Kindle si accende direttamente in Palmo
-en: The Kindle starts straight into Palmo
-de: Der Kindle startet direkt in Palmo
-fr: Le Kindle s'allume directement sur Palmo
-es: El Kindle se enciende directamente en Palmo
+it: Il Kindle si accende direttamente in MistOs
+en: The Kindle starts straight into MistOs
+de: Der Kindle startet direkt in MistOs
+fr: Le Kindle s'allume directement sur MistOs
+es: El Kindle se enciende directamente en MistOs
 
 it: Telemetria Amazon
 en: Amazon telemetry
@@ -855,11 +855,11 @@ de: Info
 fr: À propos
 es: Información
 
-it: Registro di Palmo
-en: Palmo log
-de: Palmo-Protokoll
-fr: Journal de Palmo
-es: Registro de Palmo
+it: Registro di MistOs
+en: MistOs log
+de: MistOs-Protokoll
+fr: Journal de MistOs
+es: Registro de MistOs
 
 it: Torna all'interfaccia Kindle
 en: Return to Kindle interface
@@ -927,11 +927,11 @@ de: LIZENZEN
 fr: LICENCES
 es: LICENCIAS
 
-it: Palmo è software libero (GPLv3). Usa LVGL (MIT), FBInk (GPLv3), stb_truetype (pubblico dominio) e lodepng (zlib). I font Amazon Ember sono quelli già presenti nel Kindle.
-en: Palmo is free software (GPLv3). It uses LVGL (MIT), FBInk (GPLv3), stb_truetype (public domain) and lodepng (zlib). The Amazon Ember fonts are the ones already on the Kindle.
-de: Palmo ist freie Software (GPLv3). Verwendet LVGL (MIT), FBInk (GPLv3), stb_truetype (gemeinfrei) und lodepng (zlib). Die Amazon-Ember-Schriften sind die bereits auf dem Kindle vorhandenen.
-fr: Palmo est un logiciel libre (GPLv3). Il utilise LVGL (MIT), FBInk (GPLv3), stb_truetype (domaine public) et lodepng (zlib). Les polices Amazon Ember sont celles déjà présentes sur le Kindle.
-es: Palmo es software libre (GPLv3). Usa LVGL (MIT), FBInk (GPLv3), stb_truetype (dominio público) y lodepng (zlib). Las fuentes Amazon Ember son las que ya trae el Kindle.
+it: MistOs è software libero (GPLv3). Usa LVGL (MIT), FBInk (GPLv3), stb_truetype (pubblico dominio) e lodepng (zlib). I font Amazon Ember sono quelli già presenti nel Kindle.
+en: MistOs is free software (GPLv3). It uses LVGL (MIT), FBInk (GPLv3), stb_truetype (public domain) and lodepng (zlib). The Amazon Ember fonts are the ones already on the Kindle.
+de: MistOs ist freie Software (GPLv3). Verwendet LVGL (MIT), FBInk (GPLv3), stb_truetype (gemeinfrei) und lodepng (zlib). Die Amazon-Ember-Schriften sind die bereits auf dem Kindle vorhandenen.
+fr: MistOs est un logiciel libre (GPLv3). Il utilise LVGL (MIT), FBInk (GPLv3), stb_truetype (domaine public) et lodepng (zlib). Les polices Amazon Ember sont celles déjà présentes sur le Kindle.
+es: MistOs es software libre (GPLv3). Usa LVGL (MIT), FBInk (GPLv3), stb_truetype (dominio público) y lodepng (zlib). Las fuentes Amazon Ember son las que ya trae el Kindle.
 
 it: Nessuna descrizione
 en: No description
@@ -1047,11 +1047,11 @@ de: Quelle
 fr: Origine
 es: Origen
 
-it: Catalogo verificato di Palmo
-en: Palmo verified catalog
-de: Geprüfter Palmo-Katalog
-fr: Catalogue vérifié de Palmo
-es: Catálogo verificado de Palmo
+it: Catalogo verificato di MistOs
+en: MistOs verified catalog
+de: Geprüfter MistOs-Katalog
+fr: Catalogue vérifié de MistOs
+es: Catálogo verificado de MistOs
 
 it: GitHub (non verificata)
 en: GitHub (not verified)
@@ -1101,17 +1101,17 @@ de: Store-Apps aktualisieren oder entfernen
 fr: Mettre à jour ou supprimer les apps du Store
 es: Actualiza o elimina apps de la Tienda
 
-it: Aggiornamento di Palmo
-en: Palmo update
-de: Palmo-Update
-fr: Mise à jour de Palmo
-es: Actualización de Palmo
+it: Aggiornamento di MistOs
+en: MistOs update
+de: MistOs-Update
+fr: Mise à jour de MistOs
+es: Actualización de MistOs
 
-it: Installare Palmo %s? Palmo si riavvierà; se la nuova versione non parte torna da sola alla precedente.
-en: Install Palmo %s? Palmo will restart; if the new version doesn't start it goes back to the previous one by itself.
-de: Palmo %s installieren? Palmo startet neu; startet die neue Version nicht, kehrt es automatisch zur vorherigen zurück.
-fr: Installer Palmo %s ? Palmo va redémarrer ; si la nouvelle version ne démarre pas, il revient seul à la précédente.
-es: ¿Instalar Palmo %s? Palmo se reiniciará; si la nueva versión no arranca, vuelve sola a la anterior.
+it: Installare MistOs %s? MistOs si riavvierà; se la nuova versione non parte torna da sola alla precedente.
+en: Install MistOs %s? MistOs will restart; if the new version doesn't start it goes back to the previous one by itself.
+de: MistOs %s installieren? MistOs startet neu; startet die neue Version nicht, kehrt es automatisch zur vorherigen zurück.
+fr: Installer MistOs %s ? MistOs va redémarrer ; si la nouvelle version ne démarre pas, il revient seul à la précédente.
+es: ¿Instalar MistOs %s? MistOs se reiniciará; si la nueva versión no arranca, vuelve sola a la anterior.
 
 it: Aggiornamento app
 en: App update
@@ -1131,11 +1131,11 @@ de: Herunterladen und installieren
 fr: Télécharger et installer
 es: Descargar e instalar
 
-it: Palmo %s è aggiornato
-en: Palmo %s is up to date
-de: Palmo %s ist aktuell
-fr: Palmo %s est à jour
-es: Palmo %s está actualizado
+it: MistOs %s è aggiornato
+en: MistOs %s is up to date
+de: MistOs %s ist aktuell
+fr: MistOs %s est à jour
+es: MistOs %s está actualizado
 
 it: Nessun aggiornamento
 en: No updates
@@ -1173,11 +1173,11 @@ de: KOReader wird geladen (ca. 60 MB)
 fr: Téléchargement de KOReader (environ 60 Mo)
 es: Descargando KOReader (unos 60 MB)
 
-it: Per leggere i libri Palmo usa KOReader: legge EPUB, PDF, MOBI/AZW3 senza DRM, CBZ, FB2 e DjVu.
-en: Palmo uses KOReader for books: it reads DRM-free EPUB, PDF, MOBI/AZW3, CBZ, FB2 and DjVu.
-de: Zum Lesen nutzt Palmo KOReader: liest EPUB, PDF, MOBI/AZW3 ohne DRM, CBZ, FB2 und DjVu.
-fr: Pour les livres, Palmo utilise KOReader : il lit EPUB, PDF, MOBI/AZW3 sans DRM, CBZ, FB2 et DjVu.
-es: Para leer libros Palmo usa KOReader: lee EPUB, PDF, MOBI/AZW3 sin DRM, CBZ, FB2 y DjVu.
+it: Per leggere i libri MistOs usa KOReader: legge EPUB, PDF, MOBI/AZW3 senza DRM, CBZ, FB2 e DjVu.
+en: MistOs uses KOReader for books: it reads DRM-free EPUB, PDF, MOBI/AZW3, CBZ, FB2 and DjVu.
+de: Zum Lesen nutzt MistOs KOReader: liest EPUB, PDF, MOBI/AZW3 ohne DRM, CBZ, FB2 und DjVu.
+fr: Pour les livres, MistOs utilise KOReader : il lit EPUB, PDF, MOBI/AZW3 sans DRM, CBZ, FB2 et DjVu.
+es: Para leer libros MistOs usa KOReader: lee EPUB, PDF, MOBI/AZW3 sin DRM, CBZ, FB2 y DjVu.
 
 it: Installa KOReader
 en: Install KOReader
@@ -1197,11 +1197,11 @@ de: Willkommen
 fr: Bienvenue
 es: Bienvenido
 
-it: Palmo è pronto. Tre passi per iniziare:
-en: Palmo is ready. Three steps to get started:
-de: Palmo ist bereit. Drei Schritte zum Start:
-fr: Palmo est prêt. Trois étapes pour commencer :
-es: Palmo está listo. Tres pasos para empezar:
+it: MistOs è pronto. Tre passi per iniziare:
+en: MistOs is ready. Three steps to get started:
+de: MistOs ist bereit. Drei Schritte zum Start:
+fr: MistOs est prêt. Trois étapes pour commencer :
+es: MistOs está listo. Tres pasos para empezar:
 
 it: Serve per lo Store e gli aggiornamenti
 en: Needed for the Store and updates
@@ -1251,11 +1251,11 @@ de: 3. Direktstart
 fr: 3. Démarrage direct
 es: 3. Arranque directo
 
-it: Il Kindle si accende in Palmo
-en: The Kindle starts in Palmo
-de: Der Kindle startet in Palmo
-fr: Le Kindle s'allume sur Palmo
-es: El Kindle se enciende en Palmo
+it: Il Kindle si accende in MistOs
+en: The Kindle starts in MistOs
+de: Der Kindle startet in MistOs
+fr: Le Kindle s'allume sur MistOs
+es: El Kindle se enciende en MistOs
 
 it: Impostazioni › Avvio e standby
 en: Settings › Startup and sleep
@@ -1269,11 +1269,11 @@ de: GUT ZU WISSEN
 fr: BON À SAVOIR
 es: CONVIENE SABER
 
-it: • Per tornare a Palmo chiudi l'app dal suo menu (KOReader: Menu › Esci) o tieni premuto l'angolo in alto a sinistra.\n• Tieni premuta un'icona per informazioni o per rimuovere l'app.\n• Telemetria e aggiornamenti automatici di Amazon sono bloccati.
-en: • To return to Palmo, close the app from its menu (KOReader: Menu › Exit) or press and hold the top-left corner.\n• Press and hold an icon for info or to remove the app.\n• Amazon telemetry and automatic updates are blocked.
-de: • Um zu Palmo zurückzukehren, die App über ihr Menü schließen (KOReader: Menü › Beenden) oder die obere linke Ecke gedrückt halten.\n• Ein Symbol gedrückt halten für Infos oder zum Entfernen der App.\n• Amazon-Telemetrie und automatische Updates sind blockiert.
-fr: • Pour revenir à Palmo, fermez l'app depuis son menu (KOReader : Menu › Quitter) ou maintenez le coin supérieur gauche.\n• Maintenez une icône pour les infos ou pour supprimer l'app.\n• La télémétrie et les mises à jour automatiques d'Amazon sont bloquées.
-es: • Para volver a Palmo, cierra la app desde su menú (KOReader: Menú › Salir) o mantén pulsada la esquina superior izquierda.\n• Mantén pulsado un icono para ver información o eliminar la app.\n• La telemetría y las actualizaciones automáticas de Amazon están bloqueadas.
+it: • Per tornare a MistOs chiudi l'app dal suo menu (KOReader: Menu › Esci) o tieni premuto l'angolo in alto a sinistra.\n• Tieni premuta un'icona per informazioni o per rimuovere l'app.\n• Telemetria e aggiornamenti automatici di Amazon sono bloccati.
+en: • To return to MistOs, close the app from its menu (KOReader: Menu › Exit) or press and hold the top-left corner.\n• Press and hold an icon for info or to remove the app.\n• Amazon telemetry and automatic updates are blocked.
+de: • Um zu MistOs zurückzukehren, die App über ihr Menü schließen (KOReader: Menü › Beenden) oder die obere linke Ecke gedrückt halten.\n• Ein Symbol gedrückt halten für Infos oder zum Entfernen der App.\n• Amazon-Telemetrie und automatische Updates sind blockiert.
+fr: • Pour revenir à MistOs, fermez l'app depuis son menu (KOReader : Menu › Quitter) ou maintenez le coin supérieur gauche.\n• Maintenez une icône pour les infos ou pour supprimer l'app.\n• La télémétrie et les mises à jour automatiques d'Amazon sont bloquées.
+es: • Para volver a MistOs, cierra la app desde su menú (KOReader: Menú › Salir) o mantén pulsada la esquina superior izquierda.\n• Mantén pulsado un icono para ver información o eliminar la app.\n• La telemetría y las actualizaciones automáticas de Amazon están bloqueadas.
 
 it: Inizia
 en: Get started
@@ -1293,11 +1293,11 @@ de: Kein Release veröffentlicht
 fr: Aucune version publiée
 es: No hay versiones publicadas
 
-it: La release %s non contiene il pacchetto di Palmo
-en: Release %s doesn't contain the Palmo package
-de: Release %s enthält kein Palmo-Paket
-fr: La version %s ne contient pas le paquet de Palmo
-es: La versión %s no contiene el paquete de Palmo
+it: La release %s non contiene il pacchetto di MistOs
+en: Release %s doesn't contain the MistOs package
+de: Release %s enthält kein MistOs-Paket
+fr: La version %s ne contient pas le paquet de MistOs
+es: La versión %s no contiene el paquete de MistOs
 
 it: Pacchetto danneggiato (SHA-256 non corrisponde): aggiornamento annullato
 en: Damaged package (SHA-256 mismatch): update cancelled
@@ -1311,11 +1311,11 @@ de: Ungültiges Paket
 fr: Paquet non valide
 es: Paquete no válido
 
-it: Palmo %s installato. Riavvio di Palmo…
-en: Palmo %s installed. Restarting Palmo…
-de: Palmo %s installiert. Palmo wird neu gestartet…
-fr: Palmo %s installé. Redémarrage de Palmo…
-es: Palmo %s instalado. Reiniciando Palmo…
+it: MistOs %s installato. Riavvio di MistOs…
+en: MistOs %s installed. Restarting MistOs…
+de: MistOs %s installiert. MistOs wird neu gestartet…
+fr: MistOs %s installé. Redémarrage de MistOs…
+es: MistOs %s instalado. Reiniciando MistOs…
 
 it: protetta
 en: secured
@@ -1335,11 +1335,11 @@ de: Version %s wurde verworfen: Sie startete nicht (3 Fehlstarts)
 fr: La version %s a été écartée : elle ne démarrait pas (3 échecs)
 es: La versión %s se descartó: no arrancaba (3 arranques fallidos)
 
-it: La versione %s non è più disponibile: Palmo %s è aggiornato
-en: Version %s is no longer available: Palmo %s is up to date
-de: Version %s ist nicht mehr verfügbar: Palmo %s ist aktuell
-fr: La version %s n'est plus disponible : Palmo %s est à jour
-es: La versión %s ya no está disponible: Palmo %s está actualizado
+it: La versione %s non è più disponibile: MistOs %s è aggiornato
+en: Version %s is no longer available: MistOs %s is up to date
+de: Version %s ist nicht mehr verfügbar: MistOs %s ist aktuell
+fr: La version %s n'est plus disponible : MistOs %s est à jour
+es: La versión %s ya no está disponible: MistOs %s está actualizado
 
 it: Impossibile attivare la nuova versione (memoria piena o in sola lettura)
 en: Couldn't activate the new version (storage full or read-only)
@@ -1497,11 +1497,11 @@ de: Darstellung
 fr: Apparence
 es: Apariencia
 
-it: Scuro inverte i colori (comodo al buio); Contrasto alto rende i testi più neri. La dimensione del testo riapre Palmo.
-en: Dark inverts the colors (handy in the dark); High contrast makes text blacker. Changing the text size restarts Palmo.
-de: Dunkel kehrt die Farben um (praktisch im Dunkeln); Hoher Kontrast macht Texte schwärzer. Die Textgröße startet Palmo neu.
-fr: Sombre inverse les couleurs (pratique dans le noir) ; Contraste élevé rend le texte plus noir. La taille du texte redémarre Palmo.
-es: Oscuro invierte los colores (útil a oscuras); Alto contraste hace el texto más negro. El tamaño del texto reinicia Palmo.
+it: Scuro inverte i colori (comodo al buio); Contrasto alto rende i testi più neri. La dimensione del testo riapre MistOs.
+en: Dark inverts the colors (handy in the dark); High contrast makes text blacker. Changing the text size restarts MistOs.
+de: Dunkel kehrt die Farben um (praktisch im Dunkeln); Hoher Kontrast macht Texte schwärzer. Die Textgröße startet MistOs neu.
+fr: Sombre inverse les couleurs (pratique dans le noir) ; Contraste élevé rend le texte plus noir. La taille du texte redémarre MistOs.
+es: Oscuro invierte los colores (útil a oscuras); Alto contraste hace el texto más negro. El tamaño del texto reinicia MistOs.
 
 it: Lingua e ora
 en: Language and time
@@ -1563,11 +1563,11 @@ de: Erweiterungen
 fr: Extensions
 es: Extensiones
 
-it: Per tornare a Palmo chiudi l'app dal suo menu (KOReader: Menu › Esci). Le app che non bloccano il touch si chiudono anche tenendo premuto l'angolo in alto a sinistra.
-en: To return to Palmo, close the app from its menu (KOReader: Menu › Exit). Apps that don't lock the touchscreen also close when you press and hold the top-left corner.
-de: Um zu Palmo zurückzukehren, die App über ihr Menü schließen (KOReader: Menü › Beenden). Apps, die den Touchscreen nicht sperren, schließen sich auch durch Gedrückthalten der oberen linken Ecke.
-fr: Pour revenir à Palmo, fermez l'app depuis son menu (KOReader : Menu › Quitter). Les apps qui ne bloquent pas l'écran tactile se ferment aussi en maintenant le coin supérieur gauche.
-es: Para volver a Palmo, cierra la app desde su menú (KOReader: Menú › Salir). Las apps que no bloquean la pantalla táctil también se cierran manteniendo pulsada la esquina superior izquierda.
+it: Per tornare a MistOs chiudi l'app dal suo menu (KOReader: Menu › Esci). Le app che non bloccano il touch si chiudono anche tenendo premuto l'angolo in alto a sinistra.
+en: To return to MistOs, close the app from its menu (KOReader: Menu › Exit). Apps that don't lock the touchscreen also close when you press and hold the top-left corner.
+de: Um zu MistOs zurückzukehren, die App über ihr Menü schließen (KOReader: Menü › Beenden). Apps, die den Touchscreen nicht sperren, schließen sich auch durch Gedrückthalten der oberen linken Ecke.
+fr: Pour revenir à MistOs, fermez l'app depuis son menu (KOReader : Menu › Quitter). Les apps qui ne bloquent pas l'écran tactile se ferment aussi en maintenant le coin supérieur gauche.
+es: Para volver a MistOs, cierra la app desde su menú (KOReader: Menú › Salir). Las apps que no bloquean la pantalla táctil también se cierran manteniendo pulsada la esquina superior izquierda.
 
 it: Reinstalla
 en: Reinstall

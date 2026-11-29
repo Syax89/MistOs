@@ -73,7 +73,7 @@ static void show_sleep(const char *why)
     lv_obj_set_style_pad_row(box, 30, 0);
     lv_obj_center(box);
     lv_obj_t *logo = lv_label_create(box);
-    lv_label_set_text(logo, "Palmo");
+    lv_label_set_text(logo, "MistOs");
     lv_obj_set_style_text_font(logo, FONT_XL, 0);
     lv_obj_t *l = lv_label_create(box);
     lv_label_set_text(l, _("In standby"));
@@ -134,7 +134,7 @@ static void usb_mode_check(void)
         lv_label_set_text(t, _("Collegato al computer"));
         lv_obj_set_style_text_font(t, FONT_XL, 0);
         lv_obj_t *h = lv_label_create(box);
-        lv_label_set_text(h, _("Puoi copiare libri e app nella memoria del Kindle.\nEspelli il Kindle dal computer per tornare a Palmo."));
+        lv_label_set_text(h, _("Puoi copiare libri e app nella memoria del Kindle.\nEspelli il Kindle dal computer per tornare a MistOs."));
         lv_obj_set_style_text_font(h, FONT_M, 0);
         lv_obj_set_style_text_align(h, LV_TEXT_ALIGN_CENTER, 0);
         hal_request_flash();

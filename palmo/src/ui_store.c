@@ -173,7 +173,7 @@ static void detail_open(const store_item_t *it)
     ui_row(g, _("Descrizione"), detail.desc[0] ? detail.desc : "—", NULL, NULL);
     ui_row(g, _("Repository"), detail.repo, NULL, NULL);
     if (detail.stars) { char st[32]; snprintf(st, sizeof st, "★ %d", detail.stars); ui_row(g, _("Stelle"), st, NULL, NULL); }
-    ui_row(g, _("Origine"), detail.from_catalog ? _("Catalogo verificato di Palmo") : _("GitHub (non verificata)"), NULL, NULL);
+    ui_row(g, _("Origine"), detail.from_catalog ? _("Catalogo verificato di MistOs") : _("GitHub (non verificata)"), NULL, NULL);
     if (a_mano) ui_row(g, _("Stato"), _("Già sul Kindle (installata a mano)"), NULL, NULL);
     if (inst_now) {
         ui_row(g, _("Versione installata"), s.tag, NULL, NULL);

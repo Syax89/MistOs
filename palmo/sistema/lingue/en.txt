@@ -17,7 +17,7 @@ Aggiornamenti	Updates
 In standby	Sleeping
 Premi il tasto di accensione per riattivare\nBatteria %d%%	Press the power button to wake up\nBattery %d%%
 Collegato al computer	Connected to computer
-Puoi copiare libri e app nella memoria del Kindle.\nEspelli il Kindle dal computer per tornare a Palmo.	You can copy books and apps to the Kindle's storage.\nEject the Kindle from the computer to return to Palmo.
+Puoi copiare libri e app nella memoria del Kindle.\nEspelli il Kindle dal computer per tornare a MistOs.	You can copy books and apps to the Kindle's storage.\nEject the Kindle from the computer to return to MistOs.
 Download non riuscito (%s)	Download failed (%s)
 errore di rete	network error
 GitHub non raggiungibile. Controlla il Wi-Fi.	Can't reach GitHub. Check the Wi-Fi.
@@ -45,7 +45,7 @@ Aggiornamento in corso	Updating
 Apri	Open
 INFORMAZIONI	INFORMATION
 App di sistema	System app
-App Palmo	Palmo app
+App MistOs	MistOs app
 Estensione KUAL	KUAL extension
 Tipo	Type
 Categoria	Category
@@ -83,14 +83,14 @@ Token GitHub (facoltativo)	GitHub token (optional)
 Catalogo salvato	Catalog saved
 URL del catalogo	Catalog URL
 Repository salvato	Repository saved
-Repository di Palmo	Palmo repository
-Riavviare con l'interfaccia Kindle originale? Per tornare a Palmo cancella il file STOCK dalla memoria del Kindle o usa KUAL.	Restart with the original Kindle interface? To return to Palmo, delete the STOCK file from the Kindle's storage or use KUAL.
-Chiudere Palmo e tornare all'interfaccia Kindle?	Close Palmo and return to the Kindle interface?
+Repository di MistOs	MistOs repository
+Riavviare con l'interfaccia Kindle originale? Per tornare a MistOs cancella il file STOCK dalla memoria del Kindle o usa KUAL.	Restart with the original Kindle interface? To return to MistOs, delete the STOCK file from the Kindle's storage or use KUAL.
+Chiudere MistOs e tornare all'interfaccia Kindle?	Close MistOs and return to the Kindle interface?
 Continua	Continue
-Avvio diretto attivo: al prossimo riavvio il Kindle si accenderà in Palmo	Direct boot on: the Kindle will start in Palmo at the next restart
+Avvio diretto attivo: al prossimo riavvio il Kindle si accenderà in MistOs	Direct boot on: the Kindle will start in MistOs at the next restart
 Avvio diretto disattivato	Direct boot off
 Operazione non riuscita	Operation failed
-All'accensione il Kindle aprirà Palmo invece dell'interfaccia Amazon.\n\nPer tornare indietro: Impostazioni › Torna all'interfaccia Kindle, oppure crea un file STOCK nella memoria del Kindle via USB.	When switched on, the Kindle will open Palmo instead of the Amazon interface.\n\nTo go back: Settings › Return to Kindle interface, or create a STOCK file in the Kindle's storage over USB.
+All'accensione il Kindle aprirà MistOs invece dell'interfaccia Amazon.\n\nPer tornare indietro: Impostazioni › Torna all'interfaccia Kindle, oppure crea un file STOCK nella memoria del Kindle via USB.	When switched on, the Kindle will open MistOs instead of the Amazon interface.\n\nTo go back: Settings › Return to Kindle interface, or create a STOCK file in the Kindle's storage over USB.
 Attiva	Turn on
 Mai (solo con il tasto)	Never (button only)
 Dopo %d minuti	After %d minutes
@@ -103,7 +103,7 @@ Piccolo	Small
 Normale	Normal
 Grande	Large
 Tema	Theme
-Riapro Palmo…	Restarting Palmo…
+Riapro MistOs…	Restarting MistOs…
 Dimensione del testo	Text size
 Lingua	Language
 SSH via cavo attivo: root@192.168.15.244 (si spegne da solo dopo 5 minuti senza connessioni)	SSH over cable on: root@192.168.15.244 (turns itself off after 5 minutes without connections)
@@ -120,8 +120,8 @@ Spegni	Turn off
 Disattivato	Off
 Non connesso	Not connected
 LUCE FRONTALE	FRONT LIGHT
-Avvio diretto in Palmo	Start directly in Palmo
-Il Kindle si accende direttamente in Palmo	The Kindle starts straight into Palmo
+Avvio diretto in MistOs	Start directly in MistOs
+Il Kindle si accende direttamente in MistOs	The Kindle starts straight into MistOs
 Telemetria Amazon	Amazon telemetry
 Bloccata (servizi spenti, domini bloccati)	Blocked (services off, domains blocked)
 Non bloccata	Not blocked
@@ -141,7 +141,7 @@ Non impostato (60 richieste/ora)	Not set (60 requests/hour)
 SSH via cavo USB	SSH over USB cable
 SISTEMA	SYSTEM
 Info	About
-Registro di Palmo	Palmo log
+Registro di MistOs	MistOs log
 Torna all'interfaccia Kindle	Return to Kindle interface
 Dispositivo	Device
 Firmware Amazon	Amazon firmware
@@ -153,7 +153,7 @@ Modalità	Mode
 Avvio diretto	Direct boot
 Ospite (avviato da KUAL)	Guest (started from KUAL)
 LICENZE	LICENSES
-Palmo è software libero (GPLv3). Usa LVGL (MIT), FBInk (GPLv3), stb_truetype (pubblico dominio) e lodepng (zlib). I font Amazon Ember sono quelli già presenti nel Kindle.	Palmo is free software (GPLv3). It uses LVGL (MIT), FBInk (GPLv3), stb_truetype (public domain) and lodepng (zlib). The Amazon Ember fonts are the ones already on the Kindle.
+MistOs è software libero (GPLv3). Usa LVGL (MIT), FBInk (GPLv3), stb_truetype (pubblico dominio) e lodepng (zlib). I font Amazon Ember sono quelli già presenti nel Kindle.	MistOs is free software (GPLv3). It uses LVGL (MIT), FBInk (GPLv3), stb_truetype (public domain) and lodepng (zlib). The Amazon Ember fonts are the ones already on the Kindle.
 Nessuna descrizione	No description
 In evidenza	Featured
 App per Kindle selezionate e verificate.	Selected and verified Kindle apps.
@@ -173,7 +173,7 @@ Rimuovere «%s» dal Kindle?	Remove “%s” from the Kindle?
 Descrizione	Description
 Stelle	Stars
 Origine	Source
-Catalogo verificato di Palmo	Palmo verified catalog
+Catalogo verificato di MistOs	MistOs verified catalog
 GitHub (non verificata)	GitHub (not verified)
 App per Kindle selezionate	Selected Kindle apps
 Cerca su GitHub	Search GitHub
@@ -182,23 +182,23 @@ Aggiungi un repository	Add a repository
 Scrivi utente/nome di un progetto GitHub	Enter user/name of a GitHub project
 SUL TUO KINDLE	ON YOUR KINDLE
 Aggiorna o rimuovi le app dello Store	Update or remove Store apps
-Aggiornamento di Palmo	Palmo update
-Installare Palmo %s? Palmo si riavvierà; se la nuova versione non parte torna da sola alla precedente.	Install Palmo %s? Palmo will restart; if the new version doesn't start it goes back to the previous one by itself.
+Aggiornamento di MistOs	MistOs update
+Installare MistOs %s? MistOs si riavvierà; se la nuova versione non parte torna da sola alla precedente.	Install MistOs %s? MistOs will restart; if the new version doesn't start it goes back to the previous one by itself.
 Aggiornamento app	App update
 Versione %s disponibile (installata %s)	Version %s available (installed %s)
 Scarica e installa	Download and install
-Palmo %s è aggiornato	Palmo %s is up to date
+MistOs %s è aggiornato	MistOs %s is up to date
 Nessun aggiornamento	No updates
 APP DELLO STORE	STORE APPS
 %s → %s · tocca per aggiornare	%s → %s · tap to update
 Tutte le app sono aggiornate	All apps are up to date
 Controllo aggiornamenti	Checking for updates
 Scarico KOReader (circa 60 MB)	Downloading KOReader (about 60 MB)
-Per leggere i libri Palmo usa KOReader: legge EPUB, PDF, MOBI/AZW3 senza DRM, CBZ, FB2 e DjVu.	Palmo uses KOReader for books: it reads DRM-free EPUB, PDF, MOBI/AZW3, CBZ, FB2 and DjVu.
+Per leggere i libri MistOs usa KOReader: legge EPUB, PDF, MOBI/AZW3 senza DRM, CBZ, FB2 e DjVu.	MistOs uses KOReader for books: it reads DRM-free EPUB, PDF, MOBI/AZW3, CBZ, FB2 and DjVu.
 Installa KOReader	Install KOReader
 I libri vanno copiati via USB nella cartella documents del Kindle.	Copy books over USB into the Kindle's documents folder.
 Benvenuto	Welcome
-Palmo è pronto. Tre passi per iniziare:	Palmo is ready. Three steps to get started:
+MistOs è pronto. Tre passi per iniziare:	MistOs is ready. Three steps to get started:
 Serve per lo Store e gli aggiornamenti	Needed for the Store and updates
 1. Wi-Fi	1. Wi-Fi
 1. Collegati al Wi-Fi	1. Connect to Wi-Fi
@@ -207,21 +207,21 @@ Serve per lo Store e gli aggiornamenti	Needed for the Store and updates
 KOReader è installato	KOReader is installed
 Per leggere EPUB, PDF, MOBI e fumetti	To read EPUB, PDF, MOBI and comics
 3. Avvio diretto	3. Direct boot
-Il Kindle si accende in Palmo	The Kindle starts in Palmo
+Il Kindle si accende in MistOs	The Kindle starts in MistOs
 Impostazioni › Avvio e standby	Settings › Startup and sleep
 DA SAPERE	GOOD TO KNOW
-• Per tornare a Palmo chiudi l'app dal suo menu (KOReader: Menu › Esci) o tieni premuto l'angolo in alto a sinistra.\n• Tieni premuta un'icona per informazioni o per rimuovere l'app.\n• Telemetria e aggiornamenti automatici di Amazon sono bloccati.	• To return to Palmo, close the app from its menu (KOReader: Menu › Exit) or press and hold the top-left corner.\n• Press and hold an icon for info or to remove the app.\n• Amazon telemetry and automatic updates are blocked.
+• Per tornare a MistOs chiudi l'app dal suo menu (KOReader: Menu › Esci) o tieni premuto l'angolo in alto a sinistra.\n• Tieni premuta un'icona per informazioni o per rimuovere l'app.\n• Telemetria e aggiornamenti automatici di Amazon sono bloccati.	• To return to MistOs, close the app from its menu (KOReader: Menu › Exit) or press and hold the top-left corner.\n• Press and hold an icon for info or to remove the app.\n• Amazon telemetry and automatic updates are blocked.
 Inizia	Get started
 Repository degli aggiornamenti non impostato (Impostazioni › Aggiornamenti e Store)	Update repository not set (Settings › Updates and Store)
 Nessuna release pubblicata	No release published
-La release %s non contiene il pacchetto di Palmo	Release %s doesn't contain the Palmo package
+La release %s non contiene il pacchetto di MistOs	Release %s doesn't contain the MistOs package
 Pacchetto danneggiato (SHA-256 non corrisponde): aggiornamento annullato	Damaged package (SHA-256 mismatch): update cancelled
 Pacchetto non valido	Invalid package
-Palmo %s installato. Riavvio di Palmo…	Palmo %s installed. Restarting Palmo…
+MistOs %s installato. Riavvio di MistOs…	MistOs %s installed. Restarting MistOs…
 protetta	secured
 aperta	open
 La versione %s è stata scartata: non partiva (3 avvii falliti)	Version %s was discarded: it didn't start (3 failed starts)
-La versione %s non è più disponibile: Palmo %s è aggiornato	Version %s is no longer available: Palmo %s is up to date
+La versione %s non è più disponibile: MistOs %s è aggiornato	Version %s is no longer available: MistOs %s is up to date
 Impossibile attivare la nuova versione (memoria piena o in sola lettura)	Couldn't activate the new version (storage full or read-only)
 Fuso orario	Time zone
 Roma	Rome
@@ -248,7 +248,7 @@ Avvio normale	Normal startup
 Telemetria e aggiornamenti Amazon bloccati	Amazon telemetry and updates blocked
 Telemetria Amazon non bloccata	Amazon telemetry not blocked
 Aspetto	Appearance
-Scuro inverte i colori (comodo al buio); Contrasto alto rende i testi più neri. La dimensione del testo riapre Palmo.	Dark inverts the colors (handy in the dark); High contrast makes text blacker. Changing the text size restarts Palmo.
+Scuro inverte i colori (comodo al buio); Contrasto alto rende i testi più neri. La dimensione del testo riapre MistOs.	Dark inverts the colors (handy in the dark); High contrast makes text blacker. Changing the text size restarts MistOs.
 Lingua e ora	Language and time
 Avvio e standby	Startup and sleep
 Il tasto di accensione mette sempre in standby e risveglia.	The power button always puts to sleep and wakes up.
@@ -259,7 +259,7 @@ AVANZATE	ADVANCED
 Sviluppatore	Developer
 Copia la tua chiave pubblica in palmo/rete/authorized_keys (via USB). Se nessuno è collegato, dopo 5 minuti torna la modalità chiavetta USB.	Copy your public key to palmo/rete/authorized_keys (over USB). If nobody connects, USB drive mode returns after 5 minutes.
 Estensioni	Extensions
-Per tornare a Palmo chiudi l'app dal suo menu (KOReader: Menu › Esci). Le app che non bloccano il touch si chiudono anche tenendo premuto l'angolo in alto a sinistra.	To return to Palmo, close the app from its menu (KOReader: Menu › Exit). Apps that don't lock the touchscreen also close when you press and hold the top-left corner.
+Per tornare a MistOs chiudi l'app dal suo menu (KOReader: Menu › Esci). Le app che non bloccano il touch si chiudono anche tenendo premuto l'angolo in alto a sinistra.	To return to MistOs, close the app from its menu (KOReader: Menu › Exit). Apps that don't lock the touchscreen also close when you press and hold the top-left corner.
 Reinstalla	Reinstall
 Stato	Status
 Già sul Kindle (installata a mano)	Already on the Kindle (installed manually)

@@ -239,7 +239,7 @@ void home_create(void)
     lv_obj_set_style_text_font(status_time, FONT_M, 0);
     lv_obj_align(status_time, LV_ALIGN_LEFT_MID, 0, 0);
     lv_obj_t *brand = lv_label_create(bar);
-    lv_label_set_text(brand, "Palmo");
+    lv_label_set_text(brand, "MistOs");
     lv_obj_set_style_text_font(brand, FONT_L, 0);
     lv_obj_align(brand, LV_ALIGN_CENTER, 0, 0);
     status_right = lv_label_create(bar);

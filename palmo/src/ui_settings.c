@@ -155,7 +155,7 @@ static void token_click(lv_event_t *e) { ui_input(_("Token GitHub (facoltativo)"
 static void catalog_entered(const char *t, void *u) { if (t) { config_set("catalogo_url", t); ui_toast("%s", _("Catalogo salvato")); settings_refresh(); } }
 static void catalog_click(lv_event_t *e) { ui_input(_("URL del catalogo"), config_get("catalogo_url", ""), false, catalog_entered, NULL); }
 static void repo_entered(const char *t, void *u) { if (t) { config_set("repo_palmo", t); ui_toast("%s", _("Repository salvato")); settings_refresh(); } }
-static void repo_click(lv_event_t *e) { ui_input(_("Repository di Palmo"), config_get("repo_palmo", PALMO_REPO), false, repo_entered, NULL); }
+static void repo_click(lv_event_t *e) { ui_input(_("Repository di MistOs"), config_get("repo_palmo", PALMO_REPO), false, repo_entered, NULL); }
 static void beta_toggle(lv_event_t *e) { config_set("canale", lv_obj_has_state(lv_event_get_target(e), LV_STATE_CHECKED) ? "beta" : "stabile"); }
 
 static void stock_confirm(bool ok, void *u)
@@ -163,7 +163,7 @@ static void stock_confirm(bool ok, void *u)
     if (!ok) return;
     if (sys_boot_mode()) {
         /* il file STOCK fa partire l'interfaccia Amazon al prossimo avvio (vedi sistema/avvio.sh) */
-        file_write("/mnt/us/STOCK", "creato da Palmo\n");
+        file_write("/mnt/us/STOCK", "creato da MistOs\n");
         sys_reboot();
     } else {
         lv_obj_t *scr = lv_screen_active();
@@ -175,8 +175,8 @@ static void stock_confirm(bool ok, void *u)
 
 static void stock_click(lv_event_t *e)
 {
-    ui_confirm(sys_boot_mode() ? _("Riavviare con l'interfaccia Kindle originale? Per tornare a Palmo cancella il file STOCK dalla memoria del Kindle o usa KUAL.")
-                               : _("Chiudere Palmo e tornare all'interfaccia Kindle?"),
+    ui_confirm(sys_boot_mode() ? _("Riavviare con l'interfaccia Kindle originale? Per tornare a MistOs cancella il file STOCK dalla memoria del Kindle o usa KUAL.")
+                               : _("Chiudere MistOs e tornare all'interfaccia Kindle?"),
                _("Continua"), _("Annulla"), stock_confirm, NULL);
 }
 
@@ -187,7 +187,7 @@ static void boot_work(void *a)
     char cmd[200], *out = NULL;
     snprintf(cmd, sizeof cmd, "/bin/sh " PALMO_DIR "/sistema/avvio-diretto.sh %s", boot_target ? "attiva" : "disattiva");
     int rc = run_cmd(cmd, &out);
-    snprintf(job_msg, sizeof job_msg, "%s", rc == 0 ? (boot_target ? _("Avvio diretto attivo: al prossimo riavvio il Kindle si accenderà in Palmo")
+    snprintf(job_msg, sizeof job_msg, "%s", rc == 0 ? (boot_target ? _("Avvio diretto attivo: al prossimo riavvio il Kindle si accenderà in MistOs")
                                                             : _("Avvio diretto disattivato")) : _("Operazione non riuscita"));
     free(out);
 }
@@ -203,7 +203,7 @@ static void boot_toggle(lv_event_t *e)
     lv_obj_t *sw = lv_event_get_target(e);
     boot_target = lv_obj_has_state(sw, LV_STATE_CHECKED);
     if (boot_target)
-        ui_confirm(_("All'accensione il Kindle aprirà Palmo invece dell'interfaccia Amazon.\n\n"
+        ui_confirm(_("All'accensione il Kindle aprirà MistOs invece dell'interfaccia Amazon.\n\n"
                    "Per tornare indietro: Impostazioni › Torna all'interfaccia Kindle, oppure crea un file STOCK nella memoria del Kindle via USB."),
                    _("Attiva"), _("Annulla"), boot_confirm, sw);
     else boot_confirm(true, sw);
@@ -260,7 +260,7 @@ static void tema_click(lv_event_t *e)
     ui_choice(_("Tema"), l, 3, key_index(tema_keys, 3, config_get("tema", "chiaro"), 0), tema_chosen);
 }
 /* lingua e dimensione del testo cambiano font e testi già creati: Palmo si riapre (1-2 s) */
-static void restart_palmo(void) { ui_busy(_("Riapro Palmo…")); palmo_exit_code = 42; palmo_quit = true; }
+static void restart_palmo(void) { ui_busy(_("Riapro MistOs…")); palmo_exit_code = 42; palmo_quit = true; }
 static void testo_chosen(int i)
 {
     if (!strcmp(config_get("testo", "normale"), testo_keys[i])) return;
@@ -379,7 +379,7 @@ static void open_about(lv_event_t *e)   { screen_about(); }
 
 static void log_click(lv_event_t *e)
 {
-    lv_obj_t *c = ui_page_push(_("Registro di Palmo"));
+    lv_obj_t *c = ui_page_push(_("Registro di MistOs"));
     char *out = NULL;
     run_cmd("tail -n 60 " PALMO_DIR "/log/palmo.log", &out);
     lv_obj_t *l = ui_label(c, out ? out : _("(vuoto)"), FONT_S);
@@ -465,7 +465,7 @@ static void page_aspetto(void)
     lv_obj_t *g = ui_group(c);
     ui_row(g, _("Tema"), _(tema_names[key_index(tema_keys, 3, config_get("tema", "chiaro"), 0)]), tema_click, NULL);
     ui_row(g, _("Dimensione del testo"), _(testo_names[key_index(testo_keys, 3, config_get("testo", "normale"), 1)]), testo_click, NULL);
-    ui_footer(c, _("Scuro inverte i colori (comodo al buio); Contrasto alto rende i testi più neri. La dimensione del testo riapre Palmo."));
+    ui_footer(c, _("Scuro inverte i colori (comodo al buio); Contrasto alto rende i testi più neri. La dimensione del testo riapre MistOs."));
 }
 static void page_lingua(void)
 {
@@ -482,7 +482,7 @@ static void page_avvio(void)
     cur_page = page_avvio;
     lv_obj_t *c = ui_page_push(_("Avvio e standby"));
     lv_obj_t *g = ui_group(c);
-    ui_switch_row(g, _("Avvio diretto in Palmo"), _("Il Kindle si accende direttamente in Palmo"), boot_on(), boot_toggle, NULL);
+    ui_switch_row(g, _("Avvio diretto in MistOs"), _("Il Kindle si accende direttamente in MistOs"), boot_on(), boot_toggle, NULL);
     char sb[64];
     standby_label(sb, sizeof sb);
     ui_row(g, _("Standby automatico"), sb, standby_click, NULL);
@@ -512,7 +512,7 @@ static void page_aggiornamenti(void)
     ui_switch_row(g, _("Canale beta"), _("Ricevi anche le versioni di prova"), !strcmp(config_get("canale", "stabile"), "beta"), beta_toggle, NULL);
     ui_section(c, _("AVANZATE"));
     lv_obj_t *ga = ui_group(c);
-    ui_row(ga, _("Repository di Palmo"), config_get("repo_palmo", PALMO_REPO), repo_click, NULL);
+    ui_row(ga, _("Repository di MistOs"), config_get("repo_palmo", PALMO_REPO), repo_click, NULL);
     ui_row(ga, _("Catalogo dello Store"), config_get("catalogo_url", _("Catalogo incluso")), catalog_click, NULL);
     ui_row(ga, _("Token GitHub"), config_get("github_token", NULL) ? _("Impostato") : _("Non impostato (60 richieste/ora)"), token_click, NULL);
 }
@@ -572,7 +572,7 @@ static void page_principale(void)
     ui_section(c, _("SISTEMA"));
     lv_obj_t *gs = ui_group(c);
     ui_row(gs, _("Info"), NULL, open_about, NULL);
-    ui_row(gs, _("Registro di Palmo"), NULL, log_click, NULL);
+    ui_row(gs, _("Registro di MistOs"), NULL, log_click, NULL);
     ui_row(gs, _("Torna all'interfaccia Kindle"), NULL, stock_click, NULL);
     ui_row(gs, _("Riavvia"), NULL, reboot_click, NULL);
     ui_row(gs, _("Spegni"), NULL, off_click, NULL);
@@ -588,7 +588,7 @@ void screen_about(void)
     lv_obj_t *c = ui_page_push(_("Info"));
     lv_obj_t *g = ui_group(c);
     char buf[160];
-    ui_row(g, "Palmo", updater_current(), NULL, NULL);
+    ui_row(g, "MistOs", updater_current(), NULL, NULL);
     sys_model(buf, sizeof buf);
     ui_row(g, _("Dispositivo"), buf, NULL, NULL);
     sys_firmware(buf, sizeof buf);
@@ -599,7 +599,7 @@ void screen_about(void)
     ui_row(g, _("Memoria"), buf, NULL, NULL);
     ui_row(g, _("Modalità"), sys_boot_mode() ? _("Avvio diretto") : _("Ospite (avviato da KUAL)"), NULL, NULL);
     ui_section(c, _("LICENZE"));
-    ui_footer(c, _("Palmo è software libero (GPLv3). Usa LVGL (MIT), FBInk (GPLv3), "
+    ui_footer(c, _("MistOs è software libero (GPLv3). Usa LVGL (MIT), FBInk (GPLv3), "
                 "stb_truetype (pubblico dominio) e lodepng (zlib). I font Amazon Ember sono "
                 "quelli già presenti nel Kindle."));
 }
