@@ -29,6 +29,11 @@ Ogni modifica è stata verificata da un sub-agente dedicato prima di essere inst
 - **Disinstallazione più sicura** (la rete USB si spegne solo alla fine) e `run_argv` senza
   descrittori ereditati: verificati dai sub-agenti; la disinstallazione resta da provare con te.
 - Collaudo 19/19 e 10° riavvio riuscito con questa build.
+- **Aggiornamento reale da GitHub** (29/11/2026): repository pubblico
+  [Syax89/MistOs](https://github.com/Syax89/MistOs), release v0.1.1; il Kindle è passato da 0.1.0
+  a 0.1.1 scaricando il pacchetto, verificando lo SHA-256 e riavviandosi da solo.
+- **Refresh e-ink adattivo** (scroll con anteprima veloce, pulizia senza lampeggio, lampeggio nero
+  ogni ~10 pagine), swipe non scambiati per tocchi, Impostazioni in sottopagine.
 
 ## Da provare con te (serve il Kindle in mano)
 
@@ -36,7 +41,6 @@ Ogni modifica è stata verificata da un sub-agente dedicato prima di essere inst
    riavvia: il percorso dopo il riavvio è provato).
 2. **Accensione senza cavo** e **standby a batteria** (sospensione profonda: col cavo il kernel la rifiuta).
 3. **Disinstallazione** (KUAL → Palmo → Disinstalla) e reinstallazione con lo zip.
-4. **Repository GitHub** per gli aggiornamenti reali: da creare solo se lo vuoi (nome, pubblico/privato).
 
 ## Note
 
@@ -44,4 +48,4 @@ Ogni modifica è stata verificata da un sub-agente dedicato prima di essere inst
   nel frattempo): è il tempo di avvio di Java. Richiamarla con appmgrd prima del tempo provoca
   "Impossibile avviare l'applicazione selezionata": per questo non lo facciamo.
 - KOReader v2025.10 scrive un errore in `crash.log` all'uscita: è un problema di KOReader, non di Palmo.
-- Idea futura: scelta del fuso orario nelle Impostazioni (oggi resta quello impostato da Amazon, corretto).
+- Il fuso orario si sceglie in Impostazioni › Lingua e ora.
